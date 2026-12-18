@@ -1,0 +1,77 @@
+name: Build 600D PL
+
+# Builds Magic Lantern for Canon 600D (firmware 1.0.2) with the Polish menu
+# dictionary and the "asystent" module. The result is a zip for the SD card.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ["600d-pl"]
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install the ARM toolchain
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gcc-arm-none-eabi libnewlib-arm-none-eabi python3-docutils zip unzip
+
+      - name: Show tool versions
+        run: |
+          arm-none-eabi-gcc --version | head -n 1
+          make --version | head -n 1
+          command -v rst2html
+
+      # Warnings in upstream code are not fatal here: a newer gcc can report
+      # new ones. Warnings in the Polish additions are checked in the next step.
+      - name: Build
+        working-directory: platform/600D.102
+        run: make -j"$(nproc)" FATAL_WARNINGS=n 2>&1 | tee "$GITHUB_WORKSPACE/build.log"
+
+      - name: Fail on warnings in lang.c and asystent.c
+        run: |
+          if grep -E '(^|/)(lang|asystent)\.c:[0-9]+:[0-9]+: warning' build.log; then
+            echo "::error::Compiler warnings in lang.c or asystent.c, listed above."
+            exit 1
+          fi
+
+      - name: Check the contents of the zip
+        working-directory: platform/600D.102/build
+        run: |
+          unzip -l magiclantern.zip > "$GITHUB_WORKSPACE/zip-contents.txt"
+          cat "$GITHUB_WORKSPACE/zip-contents.txt"
+          for plik in autoexec.bin ML/modules/asystent.mo ML/LANG/PL.LNG ML/modules/600D_102.sym; do
+            if ! grep -q " ${plik}\$" "$GITHUB_WORKSPACE/zip-contents.txt"; then
+              echo "::error::Missing in the zip: ${plik}"
+              exit 1
+            fi
+          done
+          ls -l autoexec.bin magiclantern.zip
+
+      - name: Upload the zip
+        uses: actions/upload-artifact@v4
+        with:
+          name: magiclantern-600D-PL
+          path: platform/600D.102/build/magiclantern.zip
+          if-no-files-found: error
+
+      - name: Upload the build log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log
+          path: |
+            build.log
+            zip-contents.txt
+          if-no-files-found: ignore

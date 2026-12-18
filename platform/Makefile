@@ -217,6 +217,7 @@ $(BUILD_DIR):
 	@mkdir -p $(BUILD_DIR)/zip/ML/data
 	@mkdir -p $(BUILD_DIR)/zip/ML/doc
 	@mkdir -p $(BUILD_DIR)/zip/ML/fonts
+	@mkdir -p $(BUILD_DIR)/zip/ML/LANG
 	@mkdir -p $(BUILD_DIR)/zip/ML/modules
 	@mkdir -p $(BUILD_DIR)/zip/ML/scripts/lib
 endif
@@ -227,6 +228,7 @@ $(ZIP_DIR): | $(BUILD_DIR)
 	$(CP) $(TOP_DIR)/data/vram/*.lut $(BUILD_DIR)/zip/ML/data
 	-$(CP) -v $(TOP_DIR)/doc/cam/* $(BUILD_DIR)/zip/ML/doc
 	$(CP) $(TOP_DIR)/data/fonts/*.rbf $(BUILD_DIR)/zip/ML/fonts
+	$(CP) $(TOP_DIR)/data/lang/*.LNG $(BUILD_DIR)/zip/ML/LANG
 	$(CP) $(TOP_DIR)/scripts/*.lua $(BUILD_DIR)/zip/ML/scripts
 	$(CP) $(TOP_DIR)/scripts/lib/*.lua $(BUILD_DIR)/zip/ML/scripts/lib
 	-$(CP) $(TOP_DIR)/doc/README.user $(BUILD_DIR)/zip/ML/README
@@ -324,6 +326,7 @@ ML_SRC_OBJS_00 = \
     ico.o \
     edmac.o \
     menu.o \
+    lang.o \
     debug.o \
     rand.o \
     posix.o \

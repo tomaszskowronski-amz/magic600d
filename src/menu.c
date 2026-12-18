@@ -39,6 +39,7 @@
 #include "debug.h"
 #include "lvinfo.h"
 #include "powersave.h"
+#include "lang.h"
 
 #define CONFIG_MENU_ICONS
 //~ #define CONFIG_MENU_DIM_HACKS
@@ -2330,7 +2331,7 @@ static void pickbox_draw(struct menu_entry * entry, int x0, int y0)
     int w = 100;
     for (int i = lo; i <= hi; i++)
     {
-        w = MAX(w, font_large.width * strlen(pickbox_string(entry, i)));
+        w = MAX(w, font_large.width * strlen(lang_tr(pickbox_string(entry, i))));
     }
 
     // don't draw the pickbox out of the screen
@@ -2358,7 +2359,7 @@ static void pickbox_draw(struct menu_entry * entry, int x0, int y0)
         int y = y0 + (i-lo) * 32;
         if (i == sel)
             selection_bar_backend(MENU_BAR_COLOR, 45, x0-16, y, w, 32);
-        bmp_printf(fnt, x0, y, pickbox_string(entry, i));
+        bmp_printf(fnt, x0, y, "%s", lang_tr(pickbox_string(entry, i)));
     }
     
     /*
@@ -2678,6 +2679,8 @@ static void display_customize_marker(struct menu_entry * entry, int x, int y)
 
 static void print_help_line(int color, int x, int y, char* msg)
 {
+    msg = (char*) lang_tr(msg);
+
     int fnt = FONT(FONT_MED, color, MENU_BG_COLOR_HEADER_FOOTER);
     int len = bmp_string_width(fnt, msg);
     
@@ -2708,6 +2711,15 @@ entry_print(
     int w0 = w;
     
     int fnt = MENU_FONT;
+
+    /* translate right before drawing; look-ups keep using the English strings */
+    const char * tr_name = lang_tr(info->name);
+    if (tr_name != info->name)
+        snprintf(info->name, MENU_MAX_NAME_LEN, "%s", tr_name);
+
+    const char * tr_value = lang_tr(info->value);
+    if (tr_value != info->value)
+        snprintf(info->value, MENU_MAX_VALUE_LEN, "%s", tr_value);
 
     if (info->warning_level == MENU_WARN_NOT_WORKING) 
         fnt = MENU_FONT_GRAY;
@@ -2985,7 +2997,7 @@ skip_name:
                 {
                     int len = bmp_string_width(FONT_MED, help2_buf);
                     if (len > 700) break;
-                    STR_APPEND(help2_buf, "%s%s", pickbox_string(entry, i), i < entry->max ? " / " : ".");
+                    STR_APPEND(help2_buf, "%s%s", lang_tr(pickbox_string(entry, i)), i < entry->max ? " / " : ".");
                 }
                 help_color = 50;
                 help2 = help2_buf;
@@ -4117,7 +4129,7 @@ void menus_display(
                     //~ bmp_printf(FONT_MED, 720 - strlen(menu->name)*font_med.width, 50, menu->name);
                 //~ else
                 if (!junkie_mode)
-                    bmp_printf(FONT(FONT_CANON, fg, NO_BG_ERASE), 5, y, "%s", menu->name);
+                    bmp_printf(FONT(FONT_CANON, fg, NO_BG_ERASE), 5, y, "%s", lang_tr(menu->name));
                 
                 int x1 = x - 1;
                 int x2 = x1 + icon_spacing + 2;
@@ -4258,7 +4270,7 @@ submenu_display(struct menu *submenu)
         w = 720 - 2 * bx;
         bmp_fill(MENU_BG_COLOR_HEADER_FOOTER,  bx,  by, w, 40);
         bmp_fill(COLOR_BLACK,  bx,  by + 40, w, h-40);
-        bmp_printf(FONT(FONT_CANON, COLOR_WHITE, NO_BG_ERASE),  bx + 15,  by + 2, "%s", submenu->name);
+        bmp_printf(FONT(FONT_CANON, COLOR_WHITE, NO_BG_ERASE),  bx + 15,  by + 2, "%s", lang_tr(submenu->name));
 
         for (int i = 0; i < 5; i++)
             bmp_draw_rect(45,  bx - i,  by - i, w + i * 2, h + i * 2);

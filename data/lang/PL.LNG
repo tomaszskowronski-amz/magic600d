@@ -1,0 +1,1861 @@
+ & Beep	 & Sygnal
+!!! DISABLE THIS OPTION WHEN YOU ARE NOT USING IT !!!  	!!! WYLACZ TA OPCJE, GDY JEJ NIE UZYWASZ !!!
+(cacheable, uncacheable, EDMAC, different data types...)	(cache, bez cache, EDMAC, rozne typy danych...)
+(displayed as 'Zoom x1' on Canon' user interface)	(wyswietlane jako 'Zoom x1' w interfejsie Canon)
+(e.g. Kingston 16GB 266x is known to require this)	(np. Kingston 16GB 266x wymaga tego)
+(in EVs above the noise floor)	(w EV powyzej poziomu szumu)
+(memcpy, dma_memcpy, DMA unit, EDMAC unit)	(memcpy, dma_memcpy, jednostka DMA, jednostka EDMAC)
+(upper theoretical limit, estimated from DxO measurements)	(gorny limit teoretyczny, szacowany z pomiarow DxO)
+(what exactly is considered highlight, midtone and shadow).	(co dokladnie uznaje sie za swiatla, polcienie i cienie).
+* Computed time inacurate if ramping interval time	* Obliczony czas niedokladny przy zmiennym interwale
+... like this :)	... jak tutaj :)
+0 (Grayscale)	0 (Skala szarosci)
+1 (OFF)	1 (WYL)
+1.0x = Canon default, 0.4x = 30minutes, 1.4x = fast card.	1.0x = domyslne Canon, 0.4x = 30 minut, 1.4x = szybka karta.
+10 sec.	10 sek.
+11...8-bit lossless	11...8-bit bezstratny
+12-bit lossless	12-bit bezstratny
+14-bit lossless	14-bit bezstratny
+14-bit: native uncompressed format used in Canon firmware.	14-bit: natywny format bez kompresji z firmware Canon.
+16:10 HDMI,t/b	16:10 HDMI,g/d
+16:9  HDMI,t/b	16:9  HDMI,g/d
+1:1 displays recorded pixels, 2:1 displays them doubled.	1:1 pokazuje zapisane piksele, 2:1 podwojone.
+1st deriv.	1. pochodna
+2 dB (digital)	2 dB (cyfrowo)
+2 sec.	2 sek.
+2-second delay	Opoznienie 2 s
+2nd deriv.	2. pochodna
+30-minute timer	Timer 30 minut
+3:2 display,t/b	3:2 ekran,g/d
+3rd p. flash LV	Lampa zewn. LV
+4 dB (digital)	4 dB (cyfrowo)
+4 sec.	4 sek.
+48 MHz (stock)	48 MHz (fabryczne)
+4:3 display,auto	4:3 ekran,auto
+6 dB (digital)	6 dB (cyfrowo)
+=> adjust ISO, shutter speed and aperture without large jumps.	=> dopasuj ISO, czas i przyslone bez duzych skokow.
+A = average, B = instant bitrate, Q = instant QScale.	A = srednia, B = chwilowy bitrate, Q = chwilowy QScale.
+A quick test which covers basic functionality. 	Szybki test podstawowych funkcji.
+A thorough test which randomly enables functions from menu. 	Dokladny test losowo wlaczajacy funkcje z menu.
+A trick to allow 3rd party flashes to fire in LiveView.	Sposob na odpalanie lamp obcych w LiveView.
+A-ISO smoothness	Plynnosc A-ISO
+ADTG Logging	Logowanie ADTG
+ADTG registers	Rejestry ADTG
+AF microadjust	Mikroregulacja AF
+AF/MF warning	Ostrzezenie AF/MF
+AFMA mode	Tryb AFMA
+AFMA scan type and range	Typ i zakres skanu AFMA
+ALO warning	Ostrzezenie ALO
+AV curve	Krzywa AV
+AV range	Zakres AV
+Abort tests	Przerwij testy
+About Magic Lantern	O Magic Lantern
+Abs: trigger enabled	Abs: wyzwalacz wl.
+Abs: trigger value	Abs: wartosc wyzw.
+Absolute Zero Sharpness	Zerowa ostrosc
+Access Mode	Tryb dostepu
+Action type	Typ akcji
+Active style	Aktywny styl
+Actual FPS	Rzeczywisty FPS
+Address to be analyzed. Press Q to select the digit to edit.	Adres do analizy. Q wybiera edytowana cyfre.
+Adjust AFMA value manually. Range: -100...+100.	Reczna wartosc AFMA. Zakres: -100...+100.
+Adjust Aperture	Reguluj przyslone
+Adjust ISO	Reguluj ISO
+Adjust Kelvin white balance and GM/BA WBShift.	Ustaw balans bieli Kelvin i GM/BA WBShift.
+Adjust Kelvin white balance.	Ustaw balans bieli Kelvin.
+Adjust Shutter	Reguluj czas
+Adjust and fine-tune ISO. Also displays APEX Sv value.	Ustaw i dostroj ISO. Pokazuje tez APEX Sv.
+Adjust aperture. Also displays APEX aperture (Av) in stops.	Ustaw przyslone. Pokazuje tez APEX (Av) w EV.
+Adjust color tone in current picture style.	Ustaw odcien w biezacym stylu zdjec.
+Adjust contrast in current picture style.	Ustaw kontrast w biezacym stylu zdjec.
+Adjust dark level, as with 'dcraw -k'. Fixes green shadows.	Ustaw poziom czerni jak 'dcraw -k'. Naprawia zielone cienie.
+Adjust saturation in current picture style.	Ustaw nasycenie w biezacym stylu zdjec.
+Adjust sharpness fineness in current picture style.	Ustaw drobnosc ostrosci w biezacym stylu zdjec.
+Adjust sharpness in current picture style.	Ustaw ostrosc w biezacym stylu zdjec.
+Adjust sharpness strength in current picture style.	Ustaw sile ostrosci w biezacym stylu zdjec.
+Adjust sharpness threshold in current picture style.	Ustaw prog ostrosci w biezacym stylu zdjec.
+Advanced Bracket	Zaawansowany bracket
+Advanced bracketing (expo, flash, DOF). Press shutter once.	Zaawansowany bracketing (ekspoz., lampa, DOF). Jedno wcisniecie.
+Advanced intervalometer ramping options.	Zaawansowane opcje rampy interwalometru.
+Advanced settings	Ustawienia zaaw.
+Advanced: WBShift, RGB multipliers, Push-button WB...	Zaawansowane: WBShift, mnozniki RGB, Push-button WB...
+Advanced: digital ISO tweaks, HTP, ISO 50, ISO 800.000...	Zaawansowane: cyfrowe ISO, HTP, ISO 50, ISO 800.000...
+After release you previos exposure will be restored.	Po zwolnieniu poprzednia ekspozycja zostanie przywrocona.
+After running this a few times, you'll get ERR70.	Po kilku uruchomieniach wystapi ERR70.
+After running this a few times, you'll run out of memory.	Po kilku uruchomieniach zabraknie pamieci.
+After you take a picture, press SET to add a voice tag.	Po zdjeciu nacisnij SET, aby dodac notatke glosowa.
+All Encrypted	Wszystkie szyfrowane
+All Images	Wszystkie zdjecia
+All lenses	Wszystkie obiektywy
+All values	Wszystkie wartosci
+Allocate 10MB of RAM	Przydziel 10MB RAM
+Allocate a buffer and check if its content is changing	Przydziel bufor i sprawdz, czy jego tresc sie zmienia
+Allocate and free a large block of RAM (16 MB); repeat 1000 times.	Alokuj i zwolnij duzy blok RAM (16 MB); powtorz 1000 razy.
+Allocate and free memory all the time (random sizes)	Przydzielaj i zwalniaj pamiec caly czas (losowe rozmiary)
+Allocate memory from SRM job buffers (normally used for still capture).	Przydziel pamiec z buforow SRM (zwykle do zdjec).
+Allocate memory from SRM job buffers.	Przydziel pamiec z buforow SRM.
+Allocate up to 50000 small blocks, 32K each, until memory gets full.	Alokuj do 50000 malych blokow po 32K, az zapelni sie pamiec.
+Allocated RAM	Przydzielony RAM
+Allocates 1MB RAM from any source, without freeing it.	Alokuje 1MB RAM z dowolnego zrodla, bez zwalniania.
+Allocates 1MB RAM using AllocateMemory, without freeing it.	Alokuje 1MB RAM przez AllocateMemory, bez zwalniania.
+Allow	Zezwol
+Allow beeps	Zezwol na sygnaly
+Allow clipping	Zezwol na obcinanie
+Allowed actions	Dozwolone akcje
+Alpha blend	Mieszanie alfa
+Also up/down keys/joystick work as +/- rating if zoomed out.	Gora/dol/joystick tez zmieniaja ocene przy pomniejszeniu.
+Also use ISO as bracket variable. Range: 100 - max AutoISO.	Uzyj ISO tez jako zmiennej bracketingu. Zakres: 100 - max AutoISO.
+Altering mode  	Tryb zmiany  
+Alternate ISO for every 2 sensor scan lines.	Naprzemienne ISO co 2 linie skanowania matrycy.
+Alternates ISO between frames. Flickers while recording.	Zmienia ISO miedzy klatkami. Miga podczas nagrywania.
+Always	Zawsze
+Always ON	Zawsze WL
+Always ON: just the Canon mode, press shutter twice.	Zawsze WL: tylko tryb Canon, spust dwa razy.
+Always ON: when you take a pic, or continuously in LiveView	Zawsze WL: przy zdjeciu lub ciagle w LiveView
+Always On	Zawsze WL
+Always use LiveView (with manual lens or after lens swap).	Zawsze uzywaj LiveView (z recznym obiektywem lub po zmianie).
+Ambient light	Swiatlo otoczenia
+Ambient light from the sensor under LCD, in raw units.	Swiatlo otoczenia z sensora pod LCD, w jednostkach raw.
+Analog Gain	Wzmocnienie analog.
+Analog ISO component (ISO at which the sensor is driven).	Analogowy skladnik ISO (ISO sterujace matryca).
+Analog gain	Wzmocnienie analog.
+Analog mic boost.	Analogowy wzmacniacz mikrofonu.
+Anamorphic	Anamorfik
+Any channel	Dowolny kanal
+Anything still running after that would be secondary CPUs or hardware.	Wszystko, co dalej dziala, to dodatkowe CPU lub sprzet.
+Aperture	Przyslona
+Aperture 	Przyslona 
+Arrow keys	Strzalki
+Arrow/SET shortcuts	Skroty strzalki/SET
+Ask for password on startup	Haslo przy starcie
+Aspect Ratio	Proporcje
+Aspect ratio	Proporcje
+Aspect ratio used for anamorphic preview correction.	Proporcje do korekcji podgladu anamorficznego.
+At what shutter speeds you want to use handheld MLU.	Przy jakich czasach uzywac MLU z reki.
+Audio	Audio
+Audio Gain	Wzmocnienie audio
+Audio Meters	Mierniki audio
+Audio RemoteShot	Wyzwalanie dzwiekiem
+Audio delay	Opoznienie audio
+Audio input: internal / external / both / auto.	Wejscie audio: wewn. / zewn. / oba / auto.
+Audio input: internal / external / both / balanced / auto.	Wejscie audio: wewn. / zewn. / oba / symetr. / auto.
+Audio meters	Mierniki audio
+Auto Load Config at Start and/or Override BR/InitQP	Auto wczytaj konfig przy starcie i/lub nadpisz BR/InitQP
+Auto Mirroring	Auto lustro
+Auto adjust Green-Magenta	Auto korekta Zielony-Magenta
+Auto adjust Kelvin	Auto korekta Kelvin
+Auto adjust Kelvin + G/M	Auto Kelvin + G/M
+Auto adjusts exposure, so you can focus manually wide open.	Auto koryguje ekspozycje, by ostrzyc recznie przy pelnym otworze.
+Auto calibrate AF microadjustment ( youtu.be/7zE50jCUPhM )	Auto kalibracja mikroregulacji AF ( youtu.be/7zE50jCUPhM )
+Auto compensate minimum ISO & minimum AV & EC changes.	Auto kompensuj zmiany min. ISO, min. AV i EC.
+Auto expose to the right when you shoot RAW.	Auto ekspozycja w prawo (ETTR) przy zdjeciach RAW.
+Auto exposure	Auto ekspozycja
+Auto exposure on Zoom	Auto ekspozycja w Zoom
+Auto int/ext	Auto wewn/zewn
+Auto range detection	Auto wykr. zakresu
+Auto-Hide	Auto-ukrywanie
+Auto-counting take number.	Automatyczne liczenie ujec.
+Auto-restart movie recording, if it happens to stop.	Auto restart nagrywania filmu, jesli sie zatrzyma.
+Auto-update	Auto-aktualizacja
+Auto: ML chooses what's best for each video mode	Auto: ML wybiera najlepsze dla kazdego trybu wideo
+Auto: ML chooses what's best for each video mode.	Auto: ML wybiera najlepsze dla kazdego trybu wideo.
+Autodetect	Autowykrywanie
+Autofocus, number of pics to take at once...	Autofokus, liczba zdjec naraz...
+Autoload Conf  	Autoladuj konf.  
+Automatic Gain Control - turn it off :)	Automatyczna regulacja wzmocnienia - wylacz ja :)
+Automatic exposure algorithm based on predefined curves.	Algorytm auto ekspozycji oparty na gotowych krzywych.
+Autorun	Autostart
+Av+MainDial	Av+Pokretlo
+Avg Bitrate	Sredni bitrate
+Away	Z dala
+B multiplier	Mnoznik B
+BLUE channel multiplier, for custom white balance.	Mnoznik kanalu NIEBIESKIEGO, do wlasnego balansu bieli.
+Background PW	PW w tle
+Background RSA	RSA w tle
+Balance fine texture details vs strong high-contrast edges.	Rownowaga drobnych detali i mocnych krawedzi kontrastu.
+Balanced	Symetryczne
+Balanced (N/A)	Symetryczne (N/D)
+Banding detection	Wykrywanie bandingu
+Bar peak decay, -40...0 dB, yellow at -12 dB, red at -3 dB.	Zanik szczytu paska, -40...0 dB, zolty -12 dB, czerwony -3 dB.
+Battery	Bateria
+Battery Icon	Ikona baterii
+Battery level	Poziom baterii
+Battery remaining. Wait for 2% discharge before reading.	Pozostala bateria. Odczekaj 2% rozladowania przed odczytem.
+Be careful :)	Ostroznie :)
+Be careful of stuttering footage.	Uwaga na zacinajacy sie obraz.
+Be careful, won't take pics if it can't autofocus.	Ostroznie, nie zrobi zdjecia, gdy nie ustawi ostrosci.
+Beep, start/stop	Sygnal, start/stop
+Beep, test tones	Sygnaly, tony test.
+Beeps on recording start for better sync.	Sygnal na starcie nagrywania, latwiejsza synchronizacja.
+Before running, focus manually on a test target in LiveView.	Przed startem ustaw recznie ostrosc na tarczy w LiveView.
+Benchmarks	Testy wydajnosci
+Benchmarks for focus peaking and menu backend (for now)	Testy peakingu ostrosci i menu (na razie)
+Best Focus	Najlepsza ostrosc
+Bit Depth	Glebia bitowa
+Bit Rate	Bitrate
+Bit Rate     	Bitrate     
+Bitmap	Bitmapa
+Bitrate Info	Info o bitrate
+Bitrate settings	Ustawienia bitrate
+Black Level	Poziom czerni
+Blink	Mruganie
+Blinking dots	Migajace kropki
+Block during REC	Blokuj podczas REC
+Block shutter button while recording (avoids ERR99)	Blokuj spust podczas nagrywania (unika ERR99)
+Blocks get encrypted with the same 64 bit key. The smaller the more secure but slower.	Bloki szyfrowane tym samym kluczem 64 bit. Mniejsze = bezpieczniej, ale wolniej.
+Blue	Niebieski
+Blue LED	Niebieska dioda
+Blue-Amber WBShift; 1 unit = 5 mireks on Kelvin axis.	Niebieski-Bursztyn WBShift; 1 jedn. = 5 miredow na osi Kelvin.
+Bolt trigger	Wyzwalacz blyskawica
+Boost on WB adjust	Podbicie przy zmianie WB
+Boost when adjusting WB	Wzmocnij przy regulacji WB
+Bootflag settings	Ustawienia bootflag
+Bottom bar	Dolny pasek
+Bottom,under 3:2	Dol, pod 3:2
+Bottom,under16:9	Dol, pod 16:9
+Bottom->Top	Dol->Gora
+Bottom-Left	Dol-Lewo
+Bottom-Right	Dol-Prawo
+Bracket focus	Bracket ostrosci
+Bracket type	Typ bracketingu
+Bracketing sequence order / type. Zero is always first.	Kolejnosc / typ sekwencji bracketingu. Zero zawsze pierwsze.
+Bright Gray	Jasnoszary
+Browse	Przegladaj
+Btw: Real focus patterns aren't working on 6D (yet?).	Przy okazji: wzorce ostrosci nie dzialaja na 6D (jeszcze?).
+Buffer Fill Method	Metoda wypeln. bufora
+Buffer R/W benchmark (5 min)	Test bufora R/W (5 min)
+Buffer usage	Uzycie bufora
+Buffer write benchmark (inf)	Test zapisu bufora (nies.)
+Buffers	Bufory
+Build	Wersja
+Bulb Duration	Czas Bulb
+Bulb Timer	Timer Bulb
+Burn-in tests	Testy obciazeniowe
+Burst	Seria
+Burst, End Trigger	Seria, wyzwalacz konca
+Busy tasks (ABS)	Zajete zadania (ABS)
+Busy tasks (REL)	Zajete zadania (REL)
+Bypass loading ML	Pomin ladowanie ML
+CBR Fixed QP	CBR staly QP
+CBR factor	Wspolczynnik CBR
+CF card	Karta CF
+CF card info: make and model.	Info o karcie CF: producent i model.
+CF card workaround	Obejscie karty CF
+CF or SD card benchmarks	Testy karty CF lub SD
+CF+SD write benchmark (1 min)	Test zapisu CF+SD (1 min)
+CF-only Buffers	Bufory tylko dla CF
+CID register contains some information about an SD card.	Rejestr CID zawiera informacje o karcie SD.
+CRC7 checksum.	Suma kontrolna CRC7.
+Cache benchmark (RAM)	Test cache (RAM)
+Cache benchmark (RAM, no cache)	Test cache (RAM, bez cache)
+Cache benchmark (ROM)	Test cache (ROM)
+Calls DisableBootDisk EvProc	Wywoluje DisableBootDisk EvProc
+Calls EnableBootDisk EvProc	Wywoluje EnableBootDisk EvProc
+Can be absolute or relative to primary ISO from Canon menu.	Moze byc bezwzgledne lub wzgledem glownego ISO z menu Canon.
+Can increase write speed.	Moze zwiekszyc predkosc zapisu.
+Can select between Metric and Imperial focus distance units	Wybor metrycznych lub imperialnych jednostek odleglosci ostrosci
+Canon analog ISO	Analog. ISO Canon
+Canon digital ISO	Cyfrowe ISO Canon
+Canon's digital ISO component. Strongly recommended: 0.	Cyfrowy skladnik ISO Canon. Zalecane: 0.
+CanonMnu:Hold->PLAY	MenuCanon:Trzym->PLAY
+Capability	Mozliwosci
+Card Benchmarks	Testy karty
+Card Spanning	Podzial na karty
+Card Warm-up	Rozgrzewanie karty
+Card label	Etykieta karty
+Card settings	Ustawienia karty
+Card test at startup	Test karty przy starcie
+Card warm-up	Rozgrzewanie karty
+Cartoon Look	Efekt kreskowki
+Cartoonish look obtained by emphasizing the edges.	Kreskowkowy wyglad przez podkreslenie krawedzi.
+Causes excessive redraws for testing the graphics backend	Powoduje nadmierne odrysowania do testu grafiki
+Causes intentionally wrong behavior to see DryOS reaction.	Celowo wywoluje bledne dzialanie, by zobaczyc reakcje DryOS.
+Center	Srodek
+Center (OFF)	Srodek (WYL)
+Center + 8 pts	Srodek + 8 pkt
+Center selection	Wybor srodka
+Center to x5 RAW	Srodek do x5 RAW
+Center/T/R/B/L	Srodek/G/P/D/L
+Center/TL/TR/BR/BL	Srodek/GL/GP/DP/DL
+Center/Top/Right	Srodek/Gora/Prawo
+Change 29:59 movie recording limit	Zmien limit nagrywania filmu 29:59
+Change H.264 bitrate. Be careful, recording may stop!	Zmien bitrate H.264. Ostroznie, nagrywanie moze sie zatrzymac!
+Change H.264 bitrate. Pick configs. Be careful, recording may stop!	Zmien bitrate H.264. Wybierz konfig. Ostroznie, nagrywanie moze stanac!
+Change camera bootflag status	Zmien status bootflag aparatu
+Change current picture style.	Zmien biezacy styl zdjec.
+Change file prefix for dual ISO photos (e.g. DUAL0001.CR2).	Zmien prefiks plikow dla zdjec dual ISO (np. DUAL0001.CR2).
+Changes / elapsed time.	Zmiany / czas, ktory uplynal.
+Changes FPS. Also disables sound and alters shutter speeds.	Zmienia FPS. Wylacza dzwiek i zmienia czasy migawki.
+Changes a DIGIC register to find out what it does. DANGER!	Zmienia rejestr DIGIC, by sprawdzic jego dzialanie. NIEBEZPIECZNE!
+Changes address to *(int*)addr [SET] or goes back [PLAY].	Zmienia adres na *(int*)addr [SET] lub wraca [PLAY].
+Changes duration of the bulb timer	Zmienia czas timera bulb
+Changes max	Zmiany maks
+Changes min	Zmiany min
+Changes the Kelvin white balance	Zmienia balans bieli Kelvin
+Changes the interval between shots	Zmienia odstep miedzy zdjeciami
+Changing FPS has side effects - choose what's best for you:	Zmiana FPS ma skutki uboczne - wybierz co najlepsze:
+Check	Sprawdz
+Check card read/write speed with a 16MB buffer. Uses a 1GB temp file.	Sprawdz predkosc karty z buforem 16MB. Uzywa pliku tymcz. 1GB.
+Check how fast is your camera. Card, CPU, graphics...	Sprawdz jak szybki jest aparat. Karta, CPU, grafika...
+Check how fast peaking runs in PLAY mode (1000 iterations).	Sprawdz szybkosc peakingu w trybie PLAY (1000 iteracji).
+Check memcpy speed using different subsystems.	Sprawdz predkosc memcpy w roznych podsystemach.
+Check memory read/write speed using different methods.	Sprawdz predkosc zapisu/odczytu pamieci roznymi metodami.
+Check speed of menu backend.	Sprawdz szybkosc backendu menu.
+Check whether the 'mirror up' event is detected correctly.	Sprawdz, czy zdarzenie 'mirror up' jest wykrywane poprawnie.
+Checks various buffer sizes. You don't need it for raw video benchmarks,	Sprawdza rozne rozmiary buforow. Niepotrzebne do testow wideo raw,
+Choose a configuration preset.	Wybierz preset konfiguracji.
+Choose af points directly, display OFF, arrows+SET.	Wybierz punkty AF wprost, ekran WYL, strzalki+SET.
+Choose an EV image indicator to display on the histogram.	Wybierz wskaznik EV obrazu na histogramie.
+Choose an option, restart the camera to apply.	Wybierz opcje, zrestartuj aparat, by zastosowac.
+Choose between YUV-based (JPG) or RAW-based histogram.	Wybierz histogram z YUV (JPG) lub RAW.
+Choose functions for arrows keys. Toggle w. 	Wybierz funkcje klawiszy strzalek. Przelacz przez
+Choose how to start the focus stacking sequence.	Wybierz sposob startu sekwencji focus stacking.
+Choose mode :Notch,EQ,Notch/EQ,Enhance [12],Loudness.	Wybierz tryb: Notch,EQ,Notch/EQ,Enhance [12],Loudness.
+Choose patterns outside ML menu, display OFF, arrows+SET.	Wybierz wzorce poza menu ML, ekran WYL, strzalki+SET.
+Choose slitscan mode:	Wybierz tryb slitscan:
+Choose the available shutter speed range:	Wybierz zakres dostepnych czasow migawki:
+Choose the behavior of SET key in ML menu:	Wybierz dzialanie SET w menu ML:
+Choose the output format (bit depth, compression) for the raw stream:	Wybierz format wyjsciowy (glebia, kompresja) strumienia raw:
+Choose the silent picture mode:	Wybierz tryb cichego zdjecia:
+Choose the variables to bracket:	Wybierz zmienne bracketingu:
+Choose what color channels are allowed to be clipped.	Wybierz, ktore kanaly kolorow moga byc przepalone.
+Choose what type of raw stream we should use in LiveView.	Wybierz typ strumienia raw w LiveView.
+Choose when mirror lock-up should be active:	Wybierz, kiedy blokada lustra ma byc aktywna:
+Choose when the picture should be taken:	Wybierz, kiedy zrobic zdjecie:
+Choose when to capture the image:	Wybierz, kiedy zapisac obraz:
+Chose the action type to perform when triggered.	Wybierz typ akcji po wyzwoleniu.
+Circle of Confusion	Krazek rozmycia
+Circle of confusion used for DOF calculations.	Kolo rozmycia do obliczen DOF.
+Clap your hands or pop a balloon to take a picture.	Klasnij lub pekni balon, by zrobic zdjecie.
+Clear Keyframes	Usun klatki kluczowe
+Clear bitmap overlays from LiveView display.	Wyczysc nakladki bitmapowe z LiveView.
+Clear overlays	Wyczysc nakladki
+Clear screen when you hold shutter halfway or when idle.	Wyczysc ekran przy pol-wcisnieciu spustu lub bezczynnosci.
+Clears all keyframes.	Czysci wszystkie klatki kluczowe.
+Click to select some random register.	Kliknij, by wybrac losowy rejestr.
+Clip warning	Ostrz. obcinania
+Clock	Zegar
+Close register log	Zamknij log rejestru
+Color	Kolor
+Color Space	Przestrzen barw
+Color Tone	Ton koloru
+Color scheme	Schemat kolorow
+Color scheme for bitmap overlays (ML menus, Canon menus...)	Schemat kolorow nakladek bitmapowych (menu ML, menu Canon...)
+Color space	Przestrzen barw
+Color space for histogram: Luma channel (YUV) / RGB.	Przestrzen kolorow histogramu: Luma (YUV) / RGB.
+Compare Images	Porownaj zdjecia
+Complete user guide	Pelna instrukcja
+Computes camera response curve for certain ISO values.	Liczy krzywa odpowiedzi aparatu dla wybranych ISO.
+Config	Konfiguracja
+Config AutoSave	Autozapis konfig.
+Config Loaded 	Konfig. wczytana 
+Config Loaded. Disabling may keep some of the parameters	Konfig wczytany. Wylaczenie moze zachowac czesc parametrow
+Config Select	Wybor konfig.
+Config auto save, manual save, restore defaults...	Auto zapis konfig., zapis reczny, przywroc domyslne...
+Config options	Opcje konfig.
+Config preset	Preset konfig.
+Configure ML beeps and play test tones (440Hz, 1kHz...)	Ustaw sygnaly ML i testuj tony (440Hz, 1kHz...)
+Configure method	Metoda konfiguracji
+Constant expo	Stala ekspozycja
+Context help	Pomoc kontekstowa
+Continuous	Ciagle
+Contrast	Kontrast
+Contrast detection method. 2: more accurate, 1: less noisy.	Detekcja kontrastu. 2: dokladniej, 1: mniej szumu.
+Copy rack focus range	Kopiuj zakres ostrosci
+Copyright	Prawa autorskie
+Corner correction        	Korekcja naroznikow        
+Correction applied between central area and corners.	Korekcja miedzy srodkiem a rogami.
+Correction with a stronger bias towards corners.	Korekcja mocniej ukierunkowana na rogi.
+Crazy color effects that may help with white balance.	Szalone efekty kolorow pomocne przy balansie bieli.
+Create Directory	Utworz katalog
+Create Keyframe	Utworz klatke kluczowa
+Create RSA Key	Utworz klucz RSA
+Create a new keyframe from the current camera settings	Utworz nowa klatke kluczowa z biezacych ustawien aparatu
+Create a stuck task	Utworz zawieszone zadanie
+Create sidecar files with exposure compensation,	Utworz pliki sidecar z kompensacja ekspozycji,
+Creates a task which will become stuck in an infinite loop.	Tworzy zadanie, ktore utknie w nieskonczonej petli.
+Creates a task which will clear the interrupts and execute while(1).	Tworzy zadanie, ktore czysci przerwania i wykonuje while(1).
+Creative Effects	Efekty kreatywne
+Crop Factor Display	Wyswietl crop factor
+Crop amount top/bot	Kadr gora/dol
+Crop info	Info o kadrze
+Crop mode	Tryb kadru
+Cropmarks	Znaczniki kadru
+Cropmarks are mostly used in movie mode.	Znaczniki kadru sa uzywane glownie w trybie filmu.
+Cropmarks or custom grids for framing.	Znaczniki kadru lub wlasne siatki do kadrowania.
+Current value of selected register. Change w. HalfShutter.	Aktualna wartosc wybranego rejestru. Zmien pol-wcisnieciem.
+Custom AF patterns (photo mode only). Ported from 400plus.	Wlasne wzorce AF (tylko tryb foto). Przeniesione z 400plus.
+Custom REC/STANDBY notifications, visual or audible	Wlasne powiadomienia REC/STANDBY, wizualne lub dzwiekowe
+Custom file prefix	Wlasny prefiks pliku
+Custom image file number (e.g. IMG_1234.JPG -> IMG_5678.JPG).	Wlasny numer pliku (np. IMG_1234.JPG -> IMG_5678.JPG).
+Custom image file prefix (e.g. IMG_1234.JPG -> ABCD1234.JPG).	Wlasny prefiks pliku (np. IMG_1234.JPG -> ABCD1234.JPG).
+Custom image folder num. You must take a picture to apply this setting.	Wlasny nr folderu. Zrob zdjecie, aby zastosowac.
+Customize Menus	Dostosuj menu
+Customize image file naming for still pictures. Experimental.	Wlasne nazwy plikow zdjec. Eksperymentalne.
+Cyan	Cyjan
+Cycle through all GUI modes and take screenshots.	Przejdz przez wszystkie tryby GUI i zrob zrzuty ekranu.
+DC filter	Filtr DC
+DIGIC register address, mask=000000FC.	Adres rejestru DIGIC, maska=000000FC.
+DIGIC register address, mask=0000FF00.	Adres rejestru DIGIC, maska=0000FF00.
+DIGIC register address, mask=FFFF0000.	Adres rejestru DIGIC, maska=FFFF0000.
+DM Log	Log DM
+DNG is slow, but needs no extra post-processing.	DNG jest wolny, ale nie wymaga dodatkowej obrobki.
+DOF (Aperture)	GO (przyslona)
+DOF Settings	Ustawienia DOF
+DOF formula	Wzor DOF
+DOF info in LiveView	Info DOF w LiveView
+DUAL (unreliable!)	DUAL (zawodne!)
+Dark	Ciemny
+Dark Gray	Ciemnoszary
+Dark Green	Ciemnozielony
+Dark Red	Ciemnoczerwony
+Darken sharp edges in bright areas.	Sciemnia ostre krawedzie w jasnych obszarach.
+Data format	Format danych
+Date	Data
+Debug	Debug
+Debug Console	Konsola debug
+Debug Trace	Sledzenie debug
+Debug mode	Tryb debug
+Decimal -10..10	Dziesietne -10..10
+Decimal -5..5	Dziesietne -5..5
+Decimal -50..500	Dziesietne -50..500
+Decimal -9..9	Dziesietne -9..9
+Decimal 0..10	Dziesietne 0..10
+Decimal 0..100	Dziesietne 0..100
+Decimal 0..15	Dziesietne 0..15
+Decimal 0..5	Dziesietne 0..5
+Decimal 0..99	Dziesietne 0..99
+Decimal 1..10000000	Dziesietne 1..10000000
+Decimal 10..20	Dziesietne 10..20
+Decimal 25..150	Dziesietne 25..150
+Decrease if you get corrupted frames (dial the desired resolution here).	Zmniejsz przy uszkodzonych klatkach (ustaw tu zadana rozdzielczosc).
+Decrease if you get strange colors as you move the camera.	Zmniejsz przy dziwnych kolorach podczas ruchu aparatu.
+Default	Domyslne
+Default value: 19 for APS-C and 29 for full-frame cameras.	Domyslnie: 19 dla APS-C i 29 dla pelnej klatki.
+Defined in source.	Zdefiniowane w kodzie.
+Deflicker percentile	Percentyl deflicker
+Deflicker target level	Poziom docel. deflicker
+Delay	Opoznienie
+Delay before starting the exposure.	Opoznienie przed rozpoczeciem ekspozycji.
+Delay between mirror and shutter movement.	Opoznienie miedzy ruchem lustra i migawki.
+Delay between the detected motion and the picture taken.	Opoznienie miedzy wykryciem ruchu a zdjeciem.
+Delay between two successive focus commands.	Opoznienie miedzy dwoma kolejnymi komendami ostrosci.
+Delay the audio that many frames. (experimental)	Opoznij audio o tyle klatek. (eksperymentalne)
+Delayed	Z opoznieniem
+Delete config	Usun konfig.
+Delete files quickly with SET+Erase (be careful!!!)	Szybkie kasowanie plikow: SET+Erase (ostroznie!!!)
+Delete files quickly with fewer keystrokes (be careful!!!)	Szybkie kasowanie plikow mniejsza liczba klawiszy (ostroznie!!!)
+Delete menu settings. Reboot to take effect.	Kasuje ustawienia menu. Wymaga restartu.
+Delete selected file	Usun wybrany plik
+Desaturate	Desaturacja
+Desired FPS	Zadany FPS
+Desired vertical resolution (only for presets with higher resolution).	Zadana rozdzielczosc pionowa (tylko dla presetow o wyzszej rozdz.).
+Detect RAM cache size by benchmarking (look for a sharp speed drop).	Wykryj rozmiar cache RAM testem (szukaj ostrego spadku szybkosci).
+Detect ROM cache size by benchmarking (look for a sharp speed drop).	Wykryj rozmiar cache ROM testem (szukaj ostrego spadku szybkosci).
+Detect Size	Wykryj rozmiar
+Diagnostic options for modules.	Opcje diagnostyczne modulow.
+Dialog templates (up/dn) and color palettes (left/right)	Szablony okien (gora/dol) i palety kolorow (lewo/prawo)
+Dialog test	Test dialogu
+Diffraction-aware	Z uwzgl. dyfrakcji
+Digital Dolly	Cyfrowy dolly
+Digital Gain	Wzmocnienie cyfrowe
+Digital Volume and R-L gain	Glosnosc cyfrowa i wzmocnienie L-P
+Digital dolly	Cyfrowy dolly
+Digital gain (LEFT). Any nonzero value reduces quality.	Wzmocnienie cyfrowe (LEWO). Wartosc inna niz 0 obniza jakosc.
+Digital gain (RIGHT). Any nonzero value reduces quality.	Wzmocnienie cyfrowe (PRAWO). Wartosc inna niz 0 obniza jakosc.
+Digital gain (not recommended, use only for headphones!)	Wzmocnienie cyfrowe (niezalecane, tylko dla sluchawek!)
+DigitalZoom Shortcut	Skrot DigitalZoom
+Dim LCD display in LiveView when idle, to save power.	Przyciemnia LCD w LiveView w bezczynnosci, oszczedza energie.
+Dim display	Przyciemnij ekran
+Disable	Wylacz
+Disable all modules	Wylacz wszystkie moduly
+Disable bootflag	Wylacz bootflag
+Disable global draw while recording.	Wylacz global draw podczas nagrywania.
+Disable sharpening completely (below Canon's zero level).	Calkowicie wylacza wyostrzanie (ponizej zera Canona).
+Disable the internal GPS at power off to save power.	Wylacza wewnetrzny GPS przy wylaczeniu aparatu, oszczedza energie.
+Disable the screen that lets you move the focus box before zooming	Wylacza ekran przesuwania ramki ostrosci przed powiekszeniem
+Disable x10 zoom in LiveView.	Wylacza zoom x10 w LiveView.
+Disable x5 or x10, boost contrast/sharpness...	Wylacza x5 lub x10, zwieksza kontrast/ostrosc...
+Disable x5 zoom in LiveView.	Wylacza zoom x5 w LiveView.
+Disabled	Wylaczone
+Disabled (press REC as usual).	Wylaczone (nacisnij REC jak zwykle).
+Disp preset	Preset ekranu
+Display	Ekran
+Display + LiveView orientation: Normal / Reverse / Mirror.	Orientacja ekranu + LiveView: Normalna / Odwrocona / Lustro.
+Display DOF above Focus distance, in LiveView.	Pokazuje GO powyzej odleglosci ostrosci w LiveView.
+Display GUI events (button codes).	Pokazuje zdarzenia GUI (kody przyciskow).
+Display LiveView image in grayscale.	Pokazuje obraz LiveView w skali szarosci.
+Display Shake	Drzenie ekranu
+Display a small recording icon with basic information.	Pokaz mala ikone nagrywania z podstawowymi danymi.
+Display a test pattern to see the color palette.	Pokazuje wzor testowy palety kolorow.
+Display during exposure	Ekran podczas ekspoz.
+Display memory contents in real-time (hexdump).	Pokazuje zawartosc pamieci na zywo (hexdump).
+Display status while recording.	Pokaz stan podczas nagrywania.
+Display the 35mm equiv. focal length including crop factor.	Pokazuje ekwiw. ogniskowej 35mm z uwzglednieniem crop.
+Display the contents of the selected script.	Pokazuje zawartosc wybranego skryptu.
+Display the image buffer sizes (LiveView and Craw).	Pokazuje rozmiary buforow obrazu (LiveView i Craw).
+Display the image in grayscale.	Pokazuje obraz w skali szarosci.
+Display total CPU usage (percentage).	Pokazuje calkowite uzycie CPU (procent).
+Display type	Typ ekranu
+Display warning dots when one color channel is clipped.	Pokazuje kropki ostrzegawcze przy przepaleniu kanalu koloru.
+Displays a graph of the current buffer usage and expected frames.	Wykres uzycia bufora i spodziewanej liczby klatek.
+Displays overlay graphics upside-down and flips arrow keys.	Nakladki do gory nogami i odwrocone strzalki.
+Displays raw contrast image (grayscale).	Pokazuje kontrast raw (skala szarosci).
+Displays the tasks started by Canon and Magic Lantern.	Pokazuje zadania uruchomione przez Canon i Magic Lantern.
+Division by zero	Dzielenie przez zero
+Do not load ML if you start the camera with SET pressed (default)	Nie laduj ML przy starcie z wcisnietym SET (domyslnie)
+Do this ONCE at HOME and then store /priv.key on your PC safely.	Zrob to RAZ w DOMU i zachowaj /priv.key bezpiecznie na PC.
+Don't allow	Nie zezwalaj
+Don't change	Nie zmieniaj
+Don't click me!	Nie klikaj!
+Don't split files on 4GiB margins.	Nie dziel plikow na granicy 4GiB.
+Double Click	Podwojne klikniecie
+Double-click top-right button in LV. Shortcuts or Zoom.	Dwuklik prawego gornego przycisku w LV. Skroty lub Zoom.
+Draw palette	Rysuj palete
+Drop that amount of lines on top and bottom each	Pomija tyle linii u gory i u dolu
+Dummy variables with various edit ranges.	Zmienne testowe o roznych zakresach edycji.
+Dump DIGIC registers	Zrzut rejestrow DIGIC
+Dump MPU memory	Zrzut pamieci MPU
+Dump ROM and RAM	Zrzut ROM i RAM
+Dump all image buffers (LV, HD, RAW) from current video mode.	Zapisuje wszystkie bufory obrazu (LV, HD, RAW) z biezacego trybu filmu.
+Dump device ID blocks	Zrzut blokow ID urzadzenia
+Dump image buffers	Zrzut buforow obrazu
+Dump serial flash	Zrzut pamieci flash
+Duration between two shots.	Czas miedzy dwoma zdjeciami.
+Duration of FPS ramping (in real-time, not in playback).	Czas narastania FPS (na zywo, nie w odtwarzaniu).
+Dynamic Range	Zakres dynamiki
+Dynamic range gained	Zyskany zakres dynamiki
+EC curve	Krzywa EC
+EC range	Zakres EC
+EDMAC display	Podglad EDMAC
+EDMAC model test	Test modelu EDMAC
+EDMAC screen test (infinite)	Test ekranu EDMAC (nies.)
+EDMAC tools	Narzedzia EDMAC
+EFIC chip temperature (raw values).	Temperatura ukladu EFIC (wartosci surowe).
+EFIC chip temperature (somewhere on the mainboard).	Temperatura ukladu EFIC (gdzies na plycie glownej).
+ETTR hint	Podpowiedz ETTR
+EV below overexposure.	EV ponizej przepalenia.
+EV increment	Krok EV
+EV indic	Wskaznik EV
+EXP: reacts to exposure changes (large movements).	EXP: reaguje na zmiany ekspozycji (duze ruchy).
+Edge + chroma	Krawedzie + chroma
+Edge Emphasis	Wzmocnienie krawedzi
+Edge image	Obraz krawedzi
+Edit ADTG/CMOS register values.	Edytuj wartosci rejestrow ADTG/CMOS.
+Edit ISO settings.	Edytuj ustawienia ISO.
+Edit ISO/Shutter settings.	Edytuj ustawienia ISO/migawki.
+Edit Script	Edytuj skrypt
+Edit Shutter settings.	Edytuj ustawienia migawki.
+Edit in LiveView	Edytuj w LiveView
+Edit mode	Tryb edycji
+Edit module config file for specific address.	Edytuj plik konfiguracji modulu dla danego adresu.
+Edit values	Edytuj wartosci
+Editing step	Krok edycji
+Either use a key combination and/or just an easier single keystroke.	Uzyj kombinacji klawiszy i/lub prostszego pojedynczego klawisza.
+Elapsed	Uplynelo
+Elapsed Time	Czas od startu
+Electronic level	Poziomica elektr.
+Electronic level indicator in 0.5 degree steps.	Elektroniczna poziomica w krokach co 0.5 stopnia.
+Emphasizes camera shake on LiveView display.	Uwydatnia drgania aparatu na ekranie LiveView.
+Enable Beeps	Wlacz sygnaly
+Enable advanced intervalometer ramping	Wlacza zaawansowane narastanie interwalometru
+Enable beep signal for misc events in ML.	Wlacza sygnal dzwiekowy dla zdarzen w ML.
+Enable bootflag	Wlacz bootflag
+Enable boundary display for all elements.	Wlacza wyswietlanie granic wszystkich elementow.
+Enable if you don't mind skipping frames (for slow cards).	Wlacz, jesli pomijanie klatek nie przeszkadza (wolne karty).
+Enable movie recording on 50D :) 	Wlacza nagrywanie filmow w 50D :)
+Enable sound	Wlacz dzwiek
+Enable to override active picture style while recording.	Wlacz, aby zastapic aktywny styl obrazu podczas nagrywania.
+Enable while recording	Wlacz podczas nagrywania
+Enable zoom when you hold the shutter halfway pressed.	Wlacza zoom po wcisnieciu spustu do polowy.
+Enable/disable ML overlay graphics (zebra, cropmarks...)	Wlacza/wylacza nakladki ML (zebry, kadrowanie...)
+Enabled	Wlaczone
+Enables 600D movie crop-mode	Wlacza tryb crop filmu 600D
+Enables functions for SET when you use arrow shortcuts.	Wlacza funkcje SET przy skrotach strzalkami.
+Encoder	Enkoder
+Encryption	Szyfrowanie
+Encryption mode	Tryb szyfrowania
+End scanline (very rough). Increase if white bar at bottom.	Linia koncowa (przyblizona). Zwieksz przy bialym pasku na dole.
+Enhnc REC	Ulepsz REC
+Enhnc RECPLAY	Ulepsz RECPLAY
+Ensure your card is formatted as exFAT!	Upewnij sie, ze karta ma format exFAT!
+Enter editing screen.	Wejdz do ekranu edycji.
+Enter/guess approximate strength above before beginning	Wpisz/zgadnij przyblizona moc powyzej przed startem
+Equivalent ISO	Rownowazne ISO
+Every other frame	Co druga klatka
+Everything	Wszystko
+Everything: show all registers as soon as they are written.	Wszystko: pokaz wszystkie rejestry zaraz po zapisie.
+Exact FPS	Dokladny FPS
+Exact FPS (computed). For fine tuning, change timer values.	Dokladne FPS (obliczone). Dla dostrojenia zmien wartosci timerow.
+Examples: IMG_1234.JPG -> ABCD1234.JPG, IMG_1234.JPG -> IMG_0001.JPG.	Przyklady: IMG_1234.JPG -> ABCD1234.JPG, IMG_1234.JPG -> IMG_0001.JPG.
+Exceptions	Wyjatki
+Execute the selected script.	Wykonaj wybrany skrypt.
+Experiment for finding optimal write buffer sizes.	Eksperyment szukania optymalnych rozmiarow bufora zapisu.
+Experimental SRAW/MRAW mode. You may get corrupted files.	Eksperymentalny tryb SRAW/MRAW. Mozliwe uszkodzone pliki.
+Experimental hacks: flush rate, GOP size. Be careful!	Eksperymentalne hacki: flush rate, rozmiar GOP. Ostroznie!
+Experimental image filters found by digging into DIGIC.	Eksperymentalne filtry obrazu znalezione w DIGIC.
+Expo	Ekspozycja
+Expo bracket. M: changes shutter. Others: changes AEcomp.	Bracketing ekspoz. M: zmienia czas. Inne: zmienia komp. AE.
+Expo. Lock	Blokada ekspoz.
+Expo. Override	Nadpis. ekspoz.
+Expo. Presets	Presety ekspoz.
+Expo. change	Zmiana ekspoz.
+Exposure (Flash)	Ekspozycja (lampa)
+Exposure (Tv,Ae)	Ekspozycja (Tv,Ae)
+Exposure Adjust	Korekta ekspozycji
+Exposure Compensation	Korekcja ekspozycji
+Exposure Fusion	Fuzja ekspozycji
+Exposure aid: display brightness from a small spot.	Pomoc ekspozycji: jasnosc z malego punktu.
+Exposure aid: each brightness level is color-coded.	Pomoc ekspozycji: kazdy poziom jasnosci ma kolor.
+Exposure aid: shows the distribution of brightness levels.	Pomoc ekspozycji: pokazuje rozklad poziomow jasnosci.
+Exposure aid: useful for checking overall brightness.	Pomoc ekspozycji: przydatne do kontroli ogolnej jasnosci.
+Exposure compensation.	Korekcja ekspozycji.
+Exposure difference between two frames.	Roznica ekspozycji miedzy dwiema klatkami.
+Exposure duration	Czas ekspozycji
+Exposure simulation (LiveView display type).	Symulacja ekspozycji (typ ekranu LiveView).
+Exposure simulation.	Symulacja ekspozycji.
+Exposure target	Cel ekspozycji
+Exposure target for ETTR. Recommended: -0.5 or -1 EV.	Cel ekspozycji dla ETTR. Zalecane: -0.5 lub -1 EV.
+Ext. step edit	Edycja kroku zewn.
+Ext. steps	Kroki zewn.
+Extended ISO/Shutter settings.	Rozszerzone ustawienia ISO/migawki.
+Extended mode	Tryb rozszerzony
+Extender	Konwerter
+External Source	Zrodlo zewnetrzne
+External stereo	Zewn. stereo
+Extra Hacks	Dodatkowe hacki
+Extreme Chroma	Skrajna chroma
+Extreme corner correction	Skrajna korekcja naroznikow
+EyeFi Trick	Trik EyeFi
+FPS override	Nadpisanie FPS
+FPS ramping	Plynna zmiana FPS
+FPS timer A	Timer A FPS
+FPS timer B	Timer B FPS
+FPS value for recording. Video will play back at Canon FPS.	FPS nagrywania. Film odtworzy sie z FPS Canona.
+FPU Emu	Emulacja FPU
+FW default	Domyslne FW
+False color	Falszywe kolory
+False color palettes for exposure, banding, green screen...	Falszywe kolory dla ekspozycji, bandingu, green screen...
+Fast	Szybko
+Faster zoom in Play mode, for pixel peeping :)	Szybszy zoom w odtwarzaniu, do podgladu pikseli :)
+Fault emulation	Emulacja bledow
+File Format	Format pliku
+File List	Lista plikow
+File Manager	Menedzer plikow
+File format to save the image as:	Format zapisu obrazu:
+File name	Nazwa pliku
+File write test. Some cards may have compatibility issues.	Test zapisu pliku. Niektore karty moga miec problemy zgodnosci.
+Files > 4GiB (exFAT)	Pliki > 4GiB (exFAT)
+Filter bias	Odchylenie filtra
+Find free EDMAC channels	Znajdz wolne kanaly EDMAC
+Fine details	Drobne szczegoly
+Fine dots	Drobne kropki
+Fine-tune shutter speed in approx 20-microsecond increments.	Dostroj czas migawki w krokach ok. 20 mikrosekund.
+Fine-tune shutter value. Displays APEX Tv or degrees equiv.	Dostroj czas migawki. Pokazuje APEX Tv lub ekwiw. w stopniach.
+Fine-tune the focus detection algorithm:	Dostroj algorytm wykrywania ostrosci:
+Firmware default / CBR (recommended) / VBR (very risky)	Domyslne / CBR (zalecane) / VBR (b. ryzykowne)
+Fixed addresses	Stale adresy
+Fixme: this will lock up if you change the video mode during the test.	Fixme: zawiesi sie przy zmianie trybu wideo w trakcie testu.
+Flash / No flash	Lampa / Bez lampy
+Flash Delay	Opoznienie lampy
+Flash Tweaks	Ustawienia lampy
+Flash expo comp.	Korekcja ekspoz. lampy
+Flash exposure compensation, 3rd party flash in LiveView...	Korekcja flesza, flesz zewnetrzny w LiveView...
+Flash exposure compensation, from -10EV to +3EV.	Korekcja ekspozycji flesza, od -10EV do +3EV.
+Flashlight	Latarka
+FlexInfo Settings	Ustawienia FlexInfo
+Flood master with RPC requests and print delay. 	Zalewa master zapytaniami RPC i pokazuje opoznienie.
+Flush movie buffer every n frames.	Oprozniaj bufor filmu co n klatek.
+Flush rate	Czestosc zrzutu
+Focal len	Ogniskowa
+Focus	Ostrosc
+Focus Distance Units	Jednostki odleglosci
+Focus End Point	Punkt koncowy ostrosci
+Focus Patterns	Wzory ostrosci
+Focus Peak	Peaking ostrosci
+Focus Ring	Pierscien ostrosci
+Focus Settings	Ustawienia ostrosci
+Focus Shortcuts	Skroty ostrosci
+Focus Stacking	Focus stacking
+Focus box	Ramka ostrosci
+Focus box settings	Ust. ramki ostrosci
+Focus confirm	Potwierdz ostrosc
+Focus direction for Left and Right keys.	Kierunek ostrosci dla klawiszy Lewo i Prawo.
+Focus direction for Up and Down keys.	Kierunek ostrosci dla klawiszy Gora i Dol.
+Focus dist	Odl. ostrosci
+Focus peaking benchmark (30s)	Test peakingu (30s)
+Focus peaking color (fixed or color coding).	Kolor peakingu ostrosci (staly lub kodowany).
+Focus peaking via DIGIC. No CPU usage!	Peaking ostrosci przez DIGIC. Bez uzycia CPU!
+Focus steps / picture	Kroki ostrosci / zdjecie
+Focus using	Ostrosc przez
+Focus with arrow keys. MENU while REC = save focus point.	Ostrosc strzalkami. MENU podczas REC = zapis punktu ostrosci.
+Focus+ZREC	Ostrosc+ZREC
+FocusR+HalfS	Piersc.+pol-wcisn.
+Follow Focus	Follow focus
+For LiveView preview only. Does not affect recording.	Tylko dla podgladu LiveView. Nie wplywa na nagranie.
+For best performance, record H.264 on SD and RAW on CF.	Najlepsza wydajnosc: H.264 na SD, RAW na CF.
+For camera nerds.	Dla maniakow aparatow.
+For intervalometer, audio remote shot and motion detect.	Dla interwalometru, zdalnego dzwiekowego i detekcji ruchu.
+For intervalometer, motion detect, trap focus, audio remote.	Dla interwalometru, detekcji ruchu, trap focus, zdalnego audio.
+For playback, go to Audio -> Sound Recorder.	Do odtwarzania: Audio -> Sound Recorder.
+For preview only - adjust display saturation.	Tylko podglad - reguluje nasycenie ekranu.
+For raw video, you want to run it either in movie mode or in PLAY mode.	Dla raw video uruchom w trybie filmu lub w trybie PLAY.
+For troubleshooting.	Do diagnozowania problemow.
+For very long exposures (several minutes).	Dla bardzo dlugich ekspozycji (kilka minut).
+Force HDMI-VGA	Wymus HDMI-VGA
+Force LiveView	Wymus LiveView
+Force low resolution (720x480) on HDMI displays.	Wymusza niska rozdzielczosc (720x480) na ekranach HDMI.
+Force style for REC	Wymus styl dla REC
+Formula for computing the depth of field:	Wzor na glebie ostrosci (GO):
+Frame Skipping	Pomijanie klatek
+Frame diff.	Roznica klatek
+Frame skip	Pomijanie klatek
+Frames	Klatki
+Framing	Kadrowanie
+Free Memory	Wolna pamiec
+Free memory available as stack space for user tasks.	Wolna pamiec jako stos dla zadan uzytkownika.
+Free memory from SRM_AllocateMemoryResourceFor1stJob.	Wolna pamiec z SRM_AllocateMemoryResourceFor1stJob.
+Free memory, shared between ML and Canon firmware.	Wolna pamiec wspolna dla ML i firmware Canona.
+Free space	Wolne miejsce
+Free text field.	Dowolne pole tekstowe.
+Freeze the GUI task	Zamroz zadanie GUI
+Freezes main GUI task. Camera will stop reacting to buttons.	Zawiesza glowne zadanie GUI. Aparat nie reaguje na przyciski.
+Frequency for ML beep and test tones (Hz).	Czestotliwosc sygnalu ML i tonow testowych (Hz).
+Frequency max	Czestotliwosc maks
+Frequency min	Czestotliwosc min
+Frozen LV	Zamrozony LV
+Full	Pelny
+Full Z on last pos.	Pelny zoom w ost. poz.
+Full range	Pelny zakres
+Full zoom on AF pt.	Pelny zoom na pkt AF
+Full-res	Pelna rozdz.
+Full-res LV	Pelna rozdz. LV
+Full-stop ISOs with HTP on. Also with -1 EV of DIGIC gain.	Pelne ISO z HTP. Takze z -1 EV wzmocnienia DIGIC.
+FullScreen	Pelny ekran
+G multiplier	Mnoznik G
+GOP size	Rozmiar GOP
+GPS Power Save	Oszczednosc GPS
+GREEN channel multiplier, for custom white balance.	Mnoznik kanalu ZIELONEGO dla wlasnego balansu bieli.
+Gain applied to both inputs in analog domain (preferred).	Wzmocnienie na obu wejsciach w domenie analogowej (zalecane).
+Gain applied to both inputs in analog domain.	Wzmocnienie na obu wejsciach w domenie analogowej.
+Games	Gry
+Ghost image	Obraz duch
+Global Draw	Rysuj globalnie
+Global Focus	Ostrosc globalna
+Go to My Menu every time you open ML menu.	Przechodz do My Menu przy kazdym otwarciu menu ML.
+Gradual Exposure	Stopniowa ekspozycja
+Grayscale	Skala szarosci
+Grayscale image	Obraz w szarosci
+Grayscale img.	Obraz szary
+Grayscale recording. Use WB or pic styles for fine tuning.	Nagrywanie w szarosci. Dostroj przez WB lub style obrazu.
+Green	Zielony
+Green Bars	Zielone paski
+Green channel	Kanal zielony
+Green-Magenta white balance shift, for fluorescent lights.	Przesuniecie bieli zielony-magenta, dla swietlowek.
+H.264 bitrate. One unit = 10 mb/s.	Bitrate H.264. Jedna jednostka = 10 mb/s.
+H.264 bitrate. One unit = 10 mb/s. 0 = Off	Bitrate H.264. Jedna jednostka = 10 mb/s. 0 = WYL
+H.264 proxy	Proxy H.264
+HDR video	Film HDR
+HPF2 Cutoff Hz	HPF2 odciecie Hz
+Hack to adjust slowest shutter from main dial.	Hack: ustawia najwolniejszy czas pokretlem glownym.
+Hacked No Prev	Hacked bez podgl.
+Half	Polowa
+Half Shutter	Pol-wcisniecie
+Half-shutter press	Pol-wcisniecie spustu
+Half-shutter release	Zwolnienie pol-wcisn.
+Half-shutter: hold	Pol-wcisniecie: trzymaj
+Half-shutter: pre only	Pol-wcisniecie: tylko pre
+Half-shutter: start/pause	Pol-wcisniecie: start/pauza
+HalfS DblClick	Pol-wcisn. 2x
+HalfShutter	Pol-wcisniecie
+Halfshutter related	Zwiazane z pol-wcisn.
+Handheld	Z reki
+Handheld Debug	Debug z reki
+Handheld Delay	Opoznienie z reki
+Handheld Shutter	Migawka z reki
+Headphone Mon.	Monitor sluchawek
+Headphone Volume	Glosnosc sluchawek
+Help	Pomoc
+Hide	Ukryj
+Hide vars that change if halfshutter is not pressed.	Ukryj zmienne, ktore sie zmieniaja bez pol-wcisniecia.
+High	Wysoki
+High FPS	Wysoki FPS
+High Jello	Duze jello
+High Pass filter	Filtr gornoprzep.
+High pass filter for wind noise reduction.	Filtr gornoprzepustowy redukcji szumu wiatru.
+High pass filter for wind noise reduction. ML26121A.pdf p77	Filtr gornoprzepustowy redukcji szumu wiatru. ML26121A.pdf p77
+High values = lower FPS, more jello effect, faster shutter.	Duze wartosci = nizsze FPS, wiecej jello, szybsza migawka.
+High values = lower FPS, shutter speed converges to 1/fps.	Duze wartosci = nizsze FPS, czas dazy do 1/fps.
+Higher values = less sensitive to motion.	Wyzsze wartosci = mniejsza czulosc na ruch.
+Highlight ignore	Ignoruj swiatla
+Highlights/shadows will be half res, with aliasing/moire.	Swiatla/cienie w pol rozdz., z aliasingiem/morea.
+Histogram [SET] and Waveform [Q] for evaluating exposure.	Histogram [SET] i Waveform [Q] do oceny ekspozycji.
+Histogram type	Typ histogramu
+Hold AF button	Trzymaj przycisk AF
+Hold SET to take a bulb exposure based on current expo settings	Przytrzymaj SET: bulb wg biezacych ustawien ekspozycji
+Hold during REC	Przytrzymaj podczas REC
+Horizontal	Poziomo
+Horizontal position / binning.	Pozycja pozioma / binning.
+Horizontal selection	Wybor poziomy
+How are the values read.	Jak odczytywane sa wartosci.
+How fast the exposure transitions should be.	Jak szybko ma sie zmieniac ekspozycja.
+How many bright pixels are allowed above the target level.	Ile jasnych pikseli dozwolone powyzej poziomu docelowego.
+How many of the largest buffers are for CF writing.	Ile najwiekszych buforow sluzy do zapisu na CF.
+How many pictures to take at once (for each trigger event).	Ile zdjec naraz (na kazde zdarzenie wyzwolenia).
+How many pictures to take when the subject comes in focus.	Ile zdjec po uzyskaniu ostrosci obiektu.
+How many pixels are considered in focus (percentage).	Ile pikseli uznac za ostre (procent).
+How many times is a value allowed to change.	Ile razy wartosc moze sie zmienic.
+How to change current value [HalfShutter]. MF(+) / AF(-).	Zmiana wartosci [pol-wcisniecie]. MF(+) / AF(-).
+How to display peaking. Alpha looks nicer, but image lags.	Jak pokazac peaking. Alpha ladniejszy, ale obraz laguje.
+How to show focus confirmation (green bars / split screen).	Jak pokazac potwierdzenie ostrosci (zielone paski / podzial ekranu).
+How to trigger the intervalometer start:	Jak wyzwolic start interwalometru:
+However some SD cards prefer SDR50 for high frequencies.	Niektore karty SD wola jednak SDR50 dla wysokich czestotliwosci.
+Hrs	Godz
+IME System	System IME
+ISO 100,200..3200, 80eq,160/160eq...2500/eq. Takes 20 min.	ISO 100,200..3200, 80eq,160/160eq...2500/eq. Trwa 20 min.
+ISO Range	Zakres ISO
+ISO Selection	Wybor ISO
+ISO curve	Krzywa ISO
+ISO equivalent (analog + digital components).	Ekwiwalent ISO (skladowe analogowa + cyfrowa).
+ISO for half of the scanlines (usually to recover shadows).	ISO dla polowy linii (zwykle do odzyskania cieni).
+ISO icon	Ikona ISO
+ISO range	Zakres ISO
+ISO shifting	Przesuw ISO
+ISO tests...	Testy ISO...
+ISO tweaks. Negative gain has better highlight roll-off.	Korekty ISO. Ujemne wzmocnienie lepiej wygasza swiatla.
+ISO val	Wart. ISO
+ISO value for one half of the frames.	Wartosc ISO dla jednej polowy klatek.
+ISO value for the other half of the frames.	Wartosc ISO dla drugiej polowy klatek.
+ISOs with -0.5/-0.7/-0.8 EV of DIGIC gain. Takes 20 mins.	ISO z -0.5/-0.7/-0.8 EV wzmocnienia DIGIC. Trwa 20 min.
+Icon	Ikona
+Idle/Menus	Bezczynnosc/Menu
+Idle/Menus+Keys	Bezczyn./Menu+Klaw.
+If ON, you have to hold half-shutter pressed for 1 second.	Jesli WL, trzymaj pol-wcisniecie spustu przez 1 sekunde.
+If RAW data is not available, it will fall back to YUV-based.	Brak danych RAW: uzyje opcji opartej na YUV.
+If enabled, ML settings are saved automatically at shutdown.	Jesli wlaczone, ustawienia ML zapisza sie przy wylaczeniu.
+If green (RD) is always above red (WR), it's safe to use single-buffering.	Jesli zielony (RD) jest zawsze nad czerwonym (WR), wystarczy 1 bufor.
+If modules have .hid files, show them anyway. Requires restart.	Pokaz pliki .hid modulow mimo wszystko. Wymaga restartu.
+If not loading a config MUST set InitQP	Bez ladowania konfiguracji MUSISZ ustawic InitQP
+Image Fine-tuning	Dostrojenie obrazu
+Image Review	Podglad zdjecia
+Image buffers	Bufory obrazu
+Image file naming	Nazwy plikow zdjec
+Image file number	Numer pliku zdjecia
+Image file prefix	Prefiks pliku zdjecia
+Image folder number	Numer folderu zdjec
+Image position	Pozycja obrazu
+Image review settings	Ustaw. podgladu zdjec
+In M mode, adjust Tv/Av/ISO without changing exposure.	W trybie M reguluj Tv/Av/ISO bez zmiany ekspozycji.
+In fact this convert int32 to you choice.	W praktyce zamienia int32 na wybrany typ.
+Include current Aperture in Keyframe	Dodaj biezaca przyslone do klatki kluczowej
+Include current ISO in Keyframe	Dodaj biezace ISO do klatki kluczowej
+Include current Shutter in Keyframe	Dodaj biezacy czas do klatki kluczowej
+Increase LiveView saturation when adjusting white balance.	Zwieksza nasycenie LiveView przy regulacji balansu bieli.
+Increase SharpContrast	Zwieksz SharpContrast
+Increase sharpness and contrast when you zoom in LiveView.	Zwieksza ostrosc i kontrast przy zoomie w LiveView.
+Info screen test (infinite)	Test ekranu info (nieskon.)
+Init QP - Lower is better. 0 = Off	Init QP - nizsze lepsze. 0 = WYL
+Input Method Editor System	System metody wprowadzania
+Input Volume	Glosnosc wejscia
+Input source	Zrodlo wejscia
+Instant Bitrate	Chwilowy bitrate
+Internal Temp	Temp. wewnetrzna
+Internal mic	Mikrofon wewn.
+Interval Time	Czas interwalu
+Intervalometer	Interwalometr
+Intervalometer Script	Skrypt interwalometru
+It may change the way you use M mode. Maybe I'm just crazy.	Moze zmienic sposob uzywania trybu M. Moze to tylko ja.
+Joystick long-press	Dlugie wcisn. joysticka
+Junkie mode	Tryb maniaka
+K ICON1	Ikona K 1
+K ICON2	Ikona K 2
+Keep console shown after modules were loaded	Zostaw konsole po zaladowaniu modulow
+Keep pressing SET to launch more threads	Naciskaj SET, by uruchomic wiecej watkow
+Keep the same exposure (brightness) as with default FPS.	Ta sama ekspozycja (jasnosc) co przy domyslnych FPS.
+Kelvin (clear)	Kelvin (czysty)
+Key Shortcuts	Skroty klawiszy
+Key size when creating a RSA key pair. The smaller, the less security you have.	Rozmiar klucza RSA. Mniejszy = mniejsze bezpieczenstwo.
+Keyframe Time	Czas klatki kluczowej
+Kill Canon GUI	Wylacz GUI Canon
+Known regs only	Tylko znane rejestry
+L/R & Set+Dial	L/P i Set+Pokretlo
+L:int R:balanced	L:wewn P:symetr.
+L:int R:ext	L:wewn P:zewn
+LCD Bright/Saturation	Jasnosc/Nasycenie LCD
+LCD Sensor Shortcuts	Skroty czujnika LCD
+LCD sensor	Czujnik LCD
+LCDsensor Remote	Pilot czujnikiem LCD
+LED will blink every 10s. WARNING: this limit is there for good reason!	LED miga co 10s. UWAGA: ten limit jest z waznego powodu!
+LED, popup	Dioda, okno
+LED, popup, beep	Dioda, okno, sygnal
+LED, popup, rep. beep	Dioda, okno, powt. sygnal
+LEFT/RIGHT: ISO. UP/DN: Kelvin white balance. SET: PushWB.	LEWO/PRAWO: ISO. GORA/DOL: balans bieli Kelvin. SET: PushWB.
+LEFT/RIGHT: LCD bright. UP/DN: LCD saturation. SET: reset.	LEWO/PRAWO: jasnosc LCD. GORA/DOL: nasycenie LCD. SET: reset.
+LEFT/RIGHT: Shutter. UP/DN: Aperture.  SET: 180d shutter.	LEWO/PRAWO: czas. GORA/DOL: przyslona. SET: czas 180d.
+LEFT/RIGHT: input gain. UP/DOWN: output gain. SET: Input.	LEWO/PRAWO: wzm. wejscia. GORA/DOL: wzm. wyjscia. SET: wejscie.
+LUT for increasing contrast in the zoom box.	LUT zwiekszajacy kontrast w ramce zoomu.
+LV DIGIC peaking	Peaking DIGIC LV
+LV Display	Ekran LV
+LV Display Presets	Presety ekranu LV
+LV Rec	Nagr. LV
+LV brightness	Jasnosc LV
+LV button	Przycisk LV
+LV contrast	Kontrast LV
+LV crazy colors	Szalone kolory LV
+LV display gain	Wzmocnienie ekranu LV
+LV raw type	Typ raw LV
+LV saturation	Nasycenie LV
+Language of the ML menus. Polish needs ML/LANG/PL.LNG.	Jezyk menu ML. Polski wymaga pliku ML/LANG/PL.LNG.
+Large	Duzy
+Largest contiguous block from shoot memory.	Najwiekszy ciagly blok z pamieci zdjec.
+Largest fragmented block from shoot memory.	Najwiekszy pofragmentowany blok z pamieci zdjec.
+Last PC	Ostatni PC
+Leave Menu	Opusc menu
+Leave unchanged	Zostaw bez zmian
+Left Digital Gain	Lewy wzm. cyfrowy
+Left Digital Gain 	Lewy wzm. cyfrowy 
+Left->Right	Lewo->Prawo
+Left/Right	Lewo/Prawo
+Left/Right dir	Kierunek L/P
+Lens	Obiektyw
+Lens ID	ID obiektywu
+Lens Info Prefs	Ust. info obiektywu
+Lens aperture	Przyslona obiektywu
+Lens info	Info obiektywu
+Let ETTR change DualISO settings so you get the SNR values	Pozwol ETTR zmieniac DualISO, by uzyskac wartosci SNR
+Level	Poziom
+Level Indicator	Wskaznik poziomu
+Linear	Liniowy
+Linear -100 .. +100	Liniowo -100 .. +100
+Linear -20 .. +20	Liniowo -20 .. +20
+Linear -40 .. +40	Liniowo -40 .. +40
+Linear or logarithmic histogram.	Histogram liniowy lub logarytmiczny.
+Link to Canon shutter	Powiaz z migawka Canon
+Link to Dual ISO	Powiaz z Dual ISO
+List Keyframes	Lista klatek kluczowych
+Lists all keyframes	Lista wszystkich klatek kluczowych
+LiveView zoom tweaks	Zoom LiveView - opcje
+LiveView: adjust Green-Magenta once for the current scene.	LiveView: raz ustaw zielony-magenta dla biezacej sceny.
+LiveView: adjust Kelvin and G-M once (Push-button WB).	LiveView: raz ustaw Kelvin i G-M (Push-button WB).
+LiveView: adjust Kelvin value once for the current scene.	LiveView: raz ustaw Kelvin dla biezacej sceny.
+Load Config	Wczytaj konfiguracje
+Load H264.ini     	Wczytaj H264.ini     
+Load modules after crash	Wczytaj moduly po awarii
+Load modules even after camera crashed and you took battery out.	Laduj moduly po awarii aparatu i wyjeciu baterii.
+Load this script in the text editor (EDITOR.LUA).	Zaladuj skrypt do edytora tekstu (EDITOR.LUA).
+Local Focus	Ostrosc lokalna
+Lock shutter value in movie mode (change from Expo only).	Blokuje czas w trybie filmu (zmiana tylko z Ekspozycji).
+Lock-up the ARM CPU	Zablokuj CPU ARM
+Log ADTG writes	Loguj zapisy ADTG
+Log DebugMessages	Loguj DebugMessages
+Log EDMAC activity	Loguj aktywnosc EDMAC
+Log TryPostEvents	Loguj TryPostEvents
+Log every	Loguj co
+Logarithmic	Logarytmiczny
+Look for	Szukaj
+Look for a specific range of values.	Szukaj okreslonego zakresu wartosci.
+Look-up Table	Tablica LUT
+Loop After	Petla po
+Loops keyframe sequence after x frames	Zapetla sekwencje klatek kluczowych po x klatkach
+Lossless DNG	DNG bezstratny
+Loud	Glosny
+Low	Niski
+Low Jello, 180d	Male jello, 180st
+Low light	Slabe swiatlo
+Low priority tasks (prio >= 0x1A) will no longer be able to run.	Zadania niskiego priorytetu (prio >= 0x1A) przestana dzialac.
+Low-level manual exposure controls (bypasses Canon limits).	Reczne sterowanie ekspozycja niskiego poziomu (omija limity Canona).
+Luma Fast	Luma szybko
+Luma: red/blue. RGB: color is reverse of clipped channel.	Luma: czerw./nieb. RGB: kolor odwrotny do przepalonego kanalu.
+Luma: red/blue. RGB: show color of the clipped channel(s).	Luma: czerw./nieb. RGB: kolor przepalonego kanalu(ow).
+ML Digital ISO	Cyfrowe ISO ML
+ML Grayscale	Skala szarosci ML
+ML ISOs	ISO ML
+ML digital ISO	Cyfrowe ISO ML
+ML should save a crash log about 0xBAADBAAD and should not crash.	ML powinien zapisac log awarii o 0xBAADBAAD i nie ulec awarii.
+ML will pause CPU-intensive graphics if buffer gets full.	ML wstrzyma grafike obciazajaca CPU gdy bufor sie zapelni.
+MLU delay used with intervalometer, bracketing etc.	Opoznienie MLU dla interwalometru, bracketingu itp.
+MLU mode	Tryb MLU
+MLU tricks: hand-held or self-timer modes.	Sztuczki MLU: tryby z reki lub samowyzwalacza.
+MMIO device.	Urzadzenie MMIO.
+MOV/MP4 time limit	Limit czasu MOV/MP4
+MOV: point camera at smth bright, 1/30, f1.8. Takes 1 min.	MOV: skieruj aparat na cos jasnego, 1/30, f1.8. Trwa 1 min.
+MVI number	Numer MVI
+Magnification	Powiekszenie
+Main Clock	Zegar glowny
+Main dial changes curve offset. Left & right sets EV steps per BV.	Pokretlo glowne zmienia offset krzywej. Lewo/prawo: EV na BV.
+Make status beeps (1 = OK, 2 = need more pictures, 3 = error).	Sygnaly stanu (1 = OK, 2 = trzeba wiecej zdjec, 3 = blad).
+Make sure that it corresponds to your extended ISO settings.	Upewnij sie, ze odpowiada rozszerzonym ustawieniom ISO.
+Make sure your preferred card is selected at startup.	Upewnij sie, ze wybrana karta jest aktywna przy starcie.
+Makes LiveView usable in complete darkness (photo mode).	Czyni LiveView uzytecznym w calkowitej ciemnosci (tryb zdjec).
+Makes the DOF preview button sticky (press to toggle).	Przycisk podgladu GO dziala jak przelacznik (wcisnij = zmiana).
+Makes the half-shutter button sticky (press to toggle).	Przycisk pol-wcisniecia dziala jak przelacznik (wcisnij = zmiana).
+Manual Load Config from selection	Reczne ladowanie konfiguracji z wyboru
+Manufacture Date Code.	Kod daty produkcji.
+Manufacturer ID.	ID producenta.
+Max ISO Range	Maks. zakres ISO
+Max Movie AutoISO	Maks. AutoISO filmu
+Maximum value for Auto ISO in movie mode.	Maksymalne ISO Auto w trybie filmu.
+May help pushing the resolution a little. Start with small increments.	Moze pomoc nieco zwiekszyc rozdzielczosc. Zacznij od malych krokow.
+May help with performance.	Moze poprawic wydajnosc.
+May help with performance. Some previews depend on GD.	Moze poprawic wydajnosc. Czesc podgladow wymaga GD.
+May increase performance.	Moze zwiekszyc wydajnosc.
+May make the image easier to see from difficult angles.	Moze ulatwic ogladanie obrazu z trudnych katow.
+Measure ND	Pomiar ND
+Measure the strength of an ND filter	Zmierz moc filtra ND
+Measurement unit for brightness level(s).	Jednostka pomiaru poziomow jasnosci.
+Medium	Sredni
+Mem Protection	Ochrona pamieci
+Memcpy benchmark (20s)	Test memcpy (20s)
+Memory Benchmarks	Testy pamieci
+Memory Browser	Przegladarka pamieci
+Memory backend checks	Testy zaplecza pamieci
+Memory benchmark (1 min)	Test pamieci (1 min)
+Memory is always scanned by 4B.	Pamiec jest zawsze skanowana co 4B.
+Memory leak test (1 minute)	Test wyciekow pamieci (1 min)
+Memory or cache benchmarks	Testy pamieci lub cache
+Memory patches	Latki pamieci
+Memory reserved statically at startup for ML binary.	Pamiec statycznie zarezerwowana przy starcie dla binarki ML.
+Memory spy	Podglad pamieci
+Memory type	Typ pamieci
+Menu Preferences	Ustawienia menu
+Menu backend test (infinite)	Test backendu menu (nieskon.)
+Menu benchmark (10s)	Test menu (10s)
+Menu edit tests	Testy edycji menu
+Menu language	Jezyk menu
+Menu screenshots	Zrzuty ekranu menu
+Method	Metoda
+Method for filling buffers. Will affect write speed.	Metoda wypelniania buforow. Wplywa na predkosc zapisu.
+Mic Boost	Wzmocnienie mikrofonu
+Mic Power	Zasilanie mikrofonu
+Mid-range correction     	Korekta srednich tonow     
+Midtone SNR limit	Limit SNR polcieni
+Midtone overlapping	Nakladanie polcieni
+Might conflict with Dual ISO prefixes (to be tested).	Moze kolidowac z prefiksami Dual ISO (do przetestowania).
+Min Movie AutoISO	Min. AutoISO filmu
+Minimum value for Auto ISO in movie mode.	Minimalne ISO Auto w trybie filmu.
+Mirror	Lustro
+Mirror Lockup	Blokada lustra
+Misc Benchmarks	Inne testy
+Misc key settings	Inne ust. klawiszy
+Misc options related to shortcut keys.	Rozne opcje zwiazane ze skrotami klawiszy.
+Mode	Tryb
+Mode 1	Tryb 1
+Mode 2	Tryb 2
+Mode 3	Tryb 3
+Mode warning	Ostrzezenie trybu
+Modified regs only	Tylko zmienione rejestry
+Module	Modul
+Module info	Info modulu
+Modules	Moduly
+Modules debug	Debug modulow
+Monitoring via A-V jack. Disable if you use a SD display.	Monitoring przez gniazdo A-V. Wylacz przy wyswietlaczu SD.
+Motion Detect	Detekcja ruchu
+Move the focus box faster (in LiveView).	Szybsze przesuwanie ramki ostrosci (w LiveView).
+Movie	Film
+Movie Logging	Log filmu
+Movie Record	Nagrywanie filmu
+Movie Restart	Restart filmu
+Movie Restart, Movie Logging, REC/Standby Notify...	Restart filmu, Logowanie filmu, Powiadomienie REC/Standby...
+Movie Tweaks	Opcje filmu
+Movie crop mode	Kadrowanie filmu
+Movie test	Test filmu
+Movie: DISP + Zoom In toggles between 1x and 3x modes.	Film: DISP + Zoom In przelacza tryby 1x i 3x.
+ND Strength	Sila ND
+NO LENS NAME	BRAK NAZWY OBIEKTYWU
+Name	Nazwa
+Near	Blisko
+Needed for int. and some other mics, but lowers impedance.	Potrzebne dla wew. i innych mikrofonow, ale obniza impedancje.
+Negative	Negatyw
+Negative image. Inverts all colors :)	Negatyw. Odwraca wszystkie kolory :)
+New Keyframe...	Nowa klatka kluczowa...
+Next range	Nastepny zakres
+No further writes will be performed on your card from the camera.	Aparat nie bedzie wiecej zapisywal na karte.
+None	Brak
+Normal	Normalny
+Normal (OFF)	Normalny (WYL)
+Normal MLU Delay	Normalne opozn. MLU
+Notch EQ	Filtr EQ
+Notch Filter	Filtr Notch
+Note: this will not remove the saved sequence.	Uwaga: nie usunie zapisanej sekwencji.
+Null pointer test (quick)	Test pustego wskaznika (szybki)
+Num. of LV display presets. Switch with 	Liczba presetow ekranu LV. Przelacz za pomoca
+Num. pics behind	Liczba zdjec za
+Num. pics in front	Liczba zdjec przed
+Number of ISO/Shutter settings.	Liczba ustawien ISO/migawki.
+Number of bracketed shots. Can be computed automatically.	Liczba zdjec w bracketingu. Moze byc liczona automatycznie.
+Number of focus steps between two pictures.	Liczba krokow ostrosci miedzy zdjeciami.
+Number of mechanical shutter actions (incl. sensor cleaning)	Liczba dzialan migawki mechanicznej (z czyszczeniem matrycy)
+Number of mirror move actions (DSLR, 0 on mirrorless)	Liczba ruchow lustra (DSLR, 0 w bezlusterkowcach)
+Number of photos made. Incl. silent (electronic) shots	Liczba zdjec. Wlacznie z cichymi (elektronicznymi)
+Number of pics	Liczba zdjec
+Number of pics taken + number of LiveView actuations	Liczba zdjec + liczba uruchomien LiveView
+Number of seconds before starting focus operation.	Liczba sekund przed rozpoczeciem ostrzenia.
+Number of shots behind current focus point.	Liczba zdjec za biezacym punktem ostrosci.
+Number of shots in front of current focus point.	Liczba zdjec przed biezacym punktem ostrosci.
+Number of shutter actions. Open submenu to learn more.	Liczba dzialan migawki. Otworz podmenu, by dowiedziec sie wiecej.
+Number of time to check for focus confirmation.	Ile razy sprawdzac potwierdzenie ostrosci.
+Numbers represent the percentage of pixels clipped.	Liczby oznaczaja procent przepalonych pikseli.
+OEM/Application ID.	ID OEM/aplikacji.
+OFF	WYL
+OFF (1)	WYL (1)
+ON	WL
+ON (!)	WL (!)
+ON (1s)	WL (1s)
+ON (fast zoom)	WL (szybki zoom)
+ON, 35mm eq.	WL, rown. 35mm
+ON, all modes	WL, wszystkie tryby
+Off	WYL
+Off/H264.ini	WYL/H264.ini
+On	WL
+On some lenses, this may be reversed.	Na niektorych obiektywach moze byc odwrotnie.
+Only used if you start bracketing by pressing the shutter.	Uzywane tylko przy starcie bracketingu spustem.
+Open submenu	Otworz podmenu
+Open submenu (Q)	Otworz podmenu (Q)
+Optimize for	Optymalizuj pod
+Options for PLAY (image review) mode.	Opcje trybu PLAY (przegladanie zdjec).
+Options for reducing power consumption during idle times.	Opcje redukcji zuzycia energii w bezczynnosci.
+Orientation	Orientacja
+Original	Oryginal
+Original: default range used by Canon in selected video mode.	Original: domyslny zakres Canona w wybranym trybie wideo.
+Other ML features may use the options below (e.g. intervalometer in LV).	Inne funkcje ML moga uzyc ponizszych opcji (np. interwalometr w LV).
+Output volume for audio monitoring (headphones only).	Glosnosc wyjscia monitoringu audio (tylko sluchawki).
+Overexposure	Prze-ekspozycja
+Overexposure threshold.	Prog przepalenia.
+Overlay	Nakladki
+Overlay any image in LiveView. In PLAY mode, press LV btn.	Nakladka dowolnego obrazu w LiveView. W PLAY wcisnij LV.
+Overlays (PLAY only)	Nakladki (tylko PLAY)
+Override	Nadpisanie
+Override audio setting by ML	Nadpisz ustawienie audio przez ML
+Override audio settings	Nadpisz ust. dzwieku
+Overriding dynamic configs will result in fixed QP	Nadpisanie konfiguracji dynamicznych da staly QP
+PLAY: quick start.	PLAY: szybki start.
+PROP Display	Ekran PROP
+Palette	Paleta
+Palette      	Paleta      
+Password	Haslo
+Percent	Procent
+Percentage	Procent
+Percentage of overall brightness level.	Procent ogolnego poziomu jasnosci.
+Performs some math operations which will divide by zero.	Wykonuje operacje z dzieleniem przez zero.
+Persistence	Trwalosc
+Photo only	Tylko zdjecia
+Photo, ExpSim	Zdjecia, ExpSim
+Photo, no ExpSim	Zdjecia, bez ExpSim
+Pic Quality	Jakosc zdjecia
+Pic.Style	Styl obrazu
+Pickbox: SET shows a list of choices, select and confirm.	Pickbox: SET pokazuje liste, wybierz i potwierdz.
+PicoC scripts...	Skrypty PicoC...
+Pics	Zdjecia
+Pics (clear)	Zdjecia (czysty)
+Pics at once	Zdjec naraz
+Pict.Style / PLAY	Styl obr. / PLAY
+Picture Style	Styl obrazu
+Picture taken when sound level becomes X dB above average.	Zdjecie gdy poziom dzwieku wzrosnie o X dB ponad srednia.
+Place your scripts under ML/SCRIPTS directory.	Umiesc skrypty w katalogu ML/SCRIPTS.
+Play a 5-second test tone with current settings.	Odtworz 5-sekundowy ton testowy z biezacymi ustawieniami.
+Play a short beep which will be used for ML events.	Odtworz krotki sygnal uzywany dla zdarzen ML.
+Play back a WAV file, in built-in speaker or headphones.	Odtworz plik WAV w glosniku lub sluchawkach.
+Play back the last raw video clip.	Odtworz ostatni klip wideo raw.
+Play mode actions	Akcje trybu odtwarzania
+Play test tone	Odtworz ton testowy
+Playback	Odtwarzanie
+Playback selected file	Odtworz wybrany plik
+Plot height	Wysokosc wykresu
+Plots the EDMAC read/write pointers within the source raw buffer.	Rysuje wskazniki odczytu/zapisu EDMAC w buforze raw.
+Pointer dereference	Dereferencja wskaznika
+Position	Pozycja
+Position of top/bottom bars, useful for external displays.	Pozycja gornego/dolnego paska, przydatne dla zewn. ekranow.
+Position of zoom box (fixed or linked to focus box).	Pozycja ramki zoomu (stala lub powiazana z ramka ostrosci).
+Post Deflicker	Post-deflicker
+Post scripts	Skrypty post
+Post-bolt frame count	Liczba klatek post-bolt
+Post-processing scripts for bracketing and focus stacking.	Skrypty po obrobce dla bracketingu i focus stackingu.
+Powersave always works during standby; optionally also while recording.	Oszczednosc energii dziala w standby; opcjonalnie tez w nagrywaniu.
+Powersave in LiveView	Oszczednosc w LiveView
+Pre-record	Pre-nagrywanie
+Pre-records a few seconds of video into memory, discarding old frames.	Nagrywa kilka sekund wideo do pamieci, kasujac stare klatki.
+Preferences related to SD/CF card operation.	Preferencje dotyczace kart SD/CF.
+Preferred card	Preferowana karta
+Prefs	Ustawienia
+Press 	Wcisnij 
+Press Av / PLAY	Wcisnij Av / PLAY
+Press FUNC / PLAY	Wcisnij FUNC / PLAY
+Press JUMP / PLAY	Wcisnij JUMP / PLAY
+Press LiveView to start recording.	Nacisnij LiveView, by zaczac nagrywanie.
+Press MENU	Wcisnij MENU
+Press PLAY	Nacisnij PLAY
+Press Q / PLAY	Wcisnij Q / PLAY
+Press REC twice: 1 - to start pre-recording, 2 - for normal recording.	Nacisnij REC 2x: 1 - pre-nagrywanie, 2 - zwykle nagrywanie.
+Press SET	Nacisnij SET
+Press SET for detailed info.	Wcisnij SET po szczegoly.
+Press SET for rack focus, or PLAY to also start recording.	SET: rack focus, PLAY: tez start nagrywania.
+Press SET to load/run this script.	Wcisnij SET, by zaladowac/uruchomic skrypt.
+Press SET to start or stop recording.	Wcisnij SET, by rozpoczac lub zatrzymac nagrywanie.
+Press shutter halfway to choose the exact moment.	Wcisnij spust do polowy, by wybrac dokladny moment.
+Pressing shutter button.	Nacisniecie spustu.
+Prevent Canon firmware from turning off LiveView after 30 minutes.	Nie pozwol Canonowi wylaczyc LiveView po 30 minutach.
+Prevents display mirroring, which may reverse ML texts.	Blokuje lustrzane odbicie ekranu, ktore moze odwrocic teksty ML.
+Preview	Podglad
+Preview Options	Opcje podgladu
+Preview straightened images from fisheye lenses. LV+PLAY.	Podglad prostowanych obrazow z fisheye. LV+PLAY.
+Product Name.	Nazwa produktu.
+Product Revision.	Wersja produktu.
+Projection	Projekcja
+Projection used for defishing (Rectilinear or Panini).	Projekcja do defishingu (Rectilinear lub Panini).
+Protect Image	Chron zdjecie
+Quality factor (-16 = best quality). Try not to use it!	Wsp. jakosci (-16 = najlepsza). Unikaj uzycia!
+Quality warning	Ostrzezenie jakosci
+Quick Erase	Szybkie kasowanie
+Quick R/W benchmark (1 min)	Szybki test R/W (1 min)
+Quick Zoom	Szybki zoom
+Quick test (around 15 min)	Szybki test (ok. 15 min)
+QuickReview default	QuickReview domyslny
+Quickly toggle between two expo presets (ISO,Tv,Av,Kelvin).	Szybko przelacz dwa presety ekspozycji (ISO,Tv,Av,Kelvin).
+R multiplier	Mnoznik R
+RAW EV indicator	Wskaznik EV RAW
+RAW recording	Nagrywanie RAW
+RAW video	Wideo RAW
+RAW video (MLV)	Wideo RAW (MLV)
+RAW zebra underexposure threshold	Prog niedoswietlenia zebr RAW
+RAW-based (RGB)	Z RAW (RGB)
+REC indicator	Wskaznik REC
+REC indicators	Wskazniki REC
+REC key	Klawisz REC
+REC/STBY notify	Powiad. REC/STBY
+RED channel multiplier, for custom white balance.	Mnoznik kanalu RED, wlasny balans bieli.
+RGB (Percent)	RGB (procent)
+RPC reliability test (infinite)	Test niezawodnosci RPC (nieskon.)
+RSA (paranoid)	RSA (paranoja)
+RSA Keysize	Dlugosc klucza RSA
+Rack Focus	Zmiana ostrosci
+Ramp between overridden FPS and default FPS. Undercrank only.	Plynna zmiana FPS od nadpisanego do domyslnego. Tylko undercrank.
+Ramp duration	Czas rampy
+Ramping options	Opcje rampy
+Ramping speed	Szybkosc rampy
+Random register	Losowy rejestr
+Random tests (infinite loop)	Testy losowe (petla nieskon.)
+Rate Control	Kontrola bitrate
+Rate Image	Ocen zdjecie
+Raw property display (read-only)	Podglad wlasciwosci RAW (tylko odczyt)
+Raw video preview (long half-shutter press to override):	Podglad wideo raw (dlugie pol-wcisniecie zmienia):
+Raw zebra underexposure	Zebry niedoswietlenia raw
+Read CF details (MAY CAUSE ERR)	Odczyt info CF (MOZE DAC BLAD)
+Read all	Czytaj wszystko
+Read the contents of CID register.	Odczyt zawartosci rejestru CID.
+Read-only.	Tylko odczyt.
+Read-only. Lenses from different manufacturers may have the same ID.	Tylko odczyt. Obiektywy roznych producentow moga miec to samo ID.
+Read-only. Should match exiftool TEST.CR2 -LensSerialNumber .	Tylko odczyt. Ma zgadzac sie z exiftool TEST.CR2 -LensSerialNumber .
+Read-only. Zoom lenses are only updated in LiveView.	Tylko odczyt. Zoomy sa aktualizowane tylko w LiveView.
+Real-time	Czas rzeczywisty
+Rec trigger	Wyzwalacz nagr.
+Rec. Status	Stan nagr.
+Record	Nagrywaj
+Record 14-bit RAW video of lightning bolts.	Nagrywaj 14-bit RAW wideo blyskawic.
+Record Digital Volume 	Cyfr. glosnosc nagr. 
+Record Digital Volume. 	Glosnosc cyfrowa nagrywania. 
+Record Effect Mode	Tryb efektu nagrywania
+Record RAW data instead of YUV422 (no decoder yet)	Nagrywaj RAW zamiast YUV422 (brak dekodera)
+Record RAW video (MLV format, no sound, basic metadata).	Nagrywaj wideo RAW (format MLV, bez dzwieku, podst. metadane).
+Record RAW video. Press LiveView to start.	Nagrywaj wideo RAW. Nacisnij LiveView, by zaczac.
+Record RAW video. Press SET to start.	Nagrywaj wideo RAW. Nacisnij SET, by zaczac.
+Record a H.264 video at the same time.	Nagrywaj jednoczesnie wideo H.264.
+Record and playback short audio clips (WAV).	Nagrywaj i odtwarzaj krotkie klipy audio (WAV).
+Record audio with WAV separately.	Nagrywaj dzwiek osobno do WAV.
+Record audio with WAV separately. Source will auto select.	Nagrywaj dzwiek osobno do WAV. Zrodlo wybierze sie samo.
+Record every n-th frame	Nagrywaj co n-ta klatke
+Record into one single file (it is faster)	Nagrywaj do jednego pliku (szybciej)
+Recording	Nagrywanie
+Records two test movies, changing settings every 2 seconds.	Nagrywa dwa filmy testowe, zmieniajac ustawienia co 2 sekundy.
+Recovery ISO	ISO odzyskiwania
+Rectangle test (infinite)	Test prostokata (nieskon.)
+Rectilinear	Prostoliniowy
+Red	Czerwony
+Red Crossout	Czerwone przekresl.
+Redraw test (infinite)	Test przerysowania (nieskon.)
+Register base  	Baza rejestru  
+Register family	Rodzina rejestru
+Register offset	Offset rejestru
+Rel: trigger enabled	Rel: wyzwalacz wlaczony
+Rel: trigger value	Rel: wartosc wyzwalacza
+Remain.4GB	Pozost. 4GB
+Remain.Card	Pozost. karta
+Remain.time (card)	Pozost. czas (karta)
+Remaining Time	Pozostaly czas
+Remember last Zoom pos	Zapamietaj poz. zoomu
+Remember last Zoom position in playback mode.	Pamietaj ostatnia pozycje Zoom w odtwarzaniu.
+Rename 422 files to MP4 (trick for EyeFi cards).	Zmien nazwy plikow 422 na MP4 (trik dla kart EyeFi).
+Rename 422 to MP4	Zmien 422 na MP4
+Rename AVI to CR2	Zmien AVI na CR2
+Rename CR2 files to AVI (trick for EyeFi cards).	Zmien nazwy plikow CR2 na AVI (trik dla kart EyeFi).
+Rename CR2 to AVI	Zmien CR2 na AVI
+Rename MP4 to 422	Zmien MP4 na 422
+Rename back AVI files to CR2 (trick for EyeFi cards).	Przywroc nazwy plikow AVI na CR2 (trik dla kart EyeFi).
+Rename back MP4 files to 422 (trick for EyeFi cards).	Przywroc nazwy plikow MP4 na 422 (trik dla kart EyeFi).
+Require long press	Wymagaj dlugiego wcisn.
+Required to load ML	Wymagane do zaladowania ML
+Reserve Card Space	Rezerwuj miejsce na karcie
+Reset menu settings	Resetuj ustawienia menu
+Reset setup	Resetuj ustawienia
+Resolution	Rozdzielczosc
+Resolution preset	Preset rozdzielczosci
+Response curve @ current ISO	Krzywa odpowiedzi @ biezace ISO
+Restore ML defaults	Przywroc domysl. ML
+Results saved in BENCH.LOG.	Wyniki zapisane w BENCH.LOG.
+Reverse	Odwrotnie
+Right Digital Gain	Prawy wzm. cyfrowy
+Right->Left	Prawo->Lewo
+Run C scripts with TinyCC, http://bellard.org/tcc/.	Uruchom skrypty C z TinyCC, http://bellard.org/tcc/.
+Run Canon's SD autotune. You can benchmark to check improvement	Uruchom autotune SD Canona. Mozna zmierzyc poprawe
+Run Script	Uruchom skrypt
+Run before uploading files to a Wi-Fi card, to avoid data corruption.	Uruchom przed wyslaniem plikow na karte Wi-Fi, by uniknac bledow.
+Run focus stack	Uruchom focus stack
+Run script	Uruchom skrypt
+Run small C-like scripts. http://code.google.com/p/picoc/	Uruchom male skrypty typu C. http://code.google.com/p/picoc/
+Run the focus stacking sequence.	Uruchom sekwencje focus stacking.
+SD Frequency	Czestotl. SD
+SD Overclock	Overclock SD
+SD bus clock. Applied at module load; restart to take effect	Zegar magistrali SD. Stosowany przy ladowaniu modulu; uruchom ponownie
+SD frequency	Czestotl. SD
+SD speed autotune	Autotuning szybk. SD
+SDR104 mode may be required for >100 MHz. It's ON by default.	SDR104 moze byc wymagany dla >100 MHz. Domyslnie WL.
+SET / main dial	SET / pokretlo
+SET action	Akcja SET
+SET at startup	SET przy starcie
+SET+Erase	SET+Kasuj
+SET+MainDial	SET+pokretlo
+SRM job total	SRM suma zadan
+SRM memory test (5 minutes)	Test pamieci SRM (5 minut)
+Same TV curve	Ta sama krzywa TV
+Sample EDMAC activity on all channels and save a log file.	Probkuj aktywnosc EDMAC na wszystkich kanalach i zapisz log.
+Sampling interval (how often EDMAC channels are polled).	Odstep probkowania (jak czesto odpytywane sa kanaly EDMAC).
+Sampling rate	Czestotl. probkowania
+Saturation	Nasycenie
+Save Keyframes	Zapisz klatki kluczowe
+Save ML settings to current preset directory.	Zapisz ustawienia ML w katalogu biezacego presetu.
+Save config	Zapisz konfiguracje
+Save config now	Zapisz konfig. teraz
+Save current keyframes to file.	Zapisz biezace klatki kluczowe do pliku.
+Save menu settings	Zapisz ustawienia menu
+Save metadata for each movie, e.g. MVI_1234.LOG	Zapisz metadane kazdego filmu, np. MVI_1234.LOG
+Save video chunks in separate folders.	Zapisuj czesci wideo w osobnych folderach.
+Saves the contents of DIGIC shadow copy to DIGIC.LOG.	Zapisuje kopie cieni DIGIC do DIGIC.LOG.
+Scaling	Skalowanie
+Scaling for input signal (useful with flat picture styles).	Skalowanie sygnalu wejsciowego (dla plaskich Picture Style).
+Scan from top to bottom as picture is taken.	Skanuj z gory na dol podczas robienia zdjecia.
+Scan passes	Przebiegi skanu
+Scan type	Typ skanu
+Scanlines	Linie skanowania
+Screen Layout	Uklad ekranu
+Screen orientation, position fine-tuning...	Orientacja ekranu, dokladne ustawienie pozycji...
+Screen will be captured when you leave this menu.	Ekran zostanie przechwycony po wyjsciu z tego menu.
+Screenshot - 10s	Zrzut ekranu - 10s
+Screenshot after 10 seconds => VRAMx.BMP.	Zrzut ekranu po 10 sekundach => VRAMx.BMP.
+Script parameter #1	Parametr skryptu #1
+Script parameter #2	Parametr skryptu #2
+Script parameter #3	Parametr skryptu #3
+Script parameter #4	Parametr skryptu #4
+Script parameter #5	Parametr skryptu #5
+Script parameter #6	Parametr skryptu #6
+Script parameter #7	Parametr skryptu #7
+Script parameter #8	Parametr skryptu #8
+Script parameter #9	Parametr skryptu #9
+Scripts	Skrypty
+Scripts for sorting intervalometer sequences.	Skrypty do sortowania sekwencji interwalometru.
+Sec	Sek
+Second game for Magic Lantern. Try it in LiveView.	Druga gra dla Magic Lantern. Sprobuj w LiveView.
+Seconds between stack segments to let flashes recycle.	Sekundy miedzy segmentami stosu, na ladowanie lamp.
+See lv_af_raw, lv_rshd_raw, lv_set_raw, KindOfCraw...	Zobacz lv_af_raw, lv_rshd_raw, lv_set_raw, KindOfCraw...
+Select a center-based AF pattern with LEFT and RIGHT keys.	Wybierz wzor AF od srodka klawiszami LEWO i PRAWO.
+Select a file name for playback.	Wybierz nazwe pliku do odtwarzania.
+Select a horizontal AF pattern with LEFT and RIGHT keys.	Wybierz poziomy wzor AF klawiszami LEWO i PRAWO.
+Select a vertical AF pattern with LEFT and RIGHT keys.	Wybierz pionowy wzor AF klawiszami LEWO i PRAWO.
+Select actions for half-shutter.	Wybierz akcje dla pol-wcisniecia.
+Select an Encoder Config. If off H264.ini will load. Exit menu to apply.	Wybierz konfiguracje kodera. Wyl: wczyta H264.ini. Wyjdz z menu by zastosowac.
+Select script	Wybierz skrypt
+Select the encryption mode. The higher the level, the less comfort you have.	Wybierz tryb szyfrowania. Im wyzszy poziom, tym mniej wygody.
+Select whether this script will be loaded at camera startup.	Wybierz, czy skrypt ladowac przy starcie aparatu.
+Select which PicStyle to use while recording.	Wybierz Picture Style uzywany podczas nagrywania.
+Self tests	Autotesty
+Self-Timer	Samowyzwalacz
+Separate WAV	Osobny WAV
+Sequence	Sekwencja
+Serial Number.	Numer seryjny.
+Serial num	Nr seryjny
+Set GOP size to n frames.	Ustaw rozmiar GOP na n klatek.
+Set end address as start address.	Ustaw adres koncowy jako poczatkowy.
+Set keyframes by global time (time of day)	Ustaw klatki kluczowe wg czasu globalnego (pora dnia)
+Set line skipping to get this resolution	Ustaw pomijanie linii dla tej rozdzielczosci
+Set minimum shutter value.	Ustaw minimalny czas migawki.
+Set password	Ustaw haslo
+Set the cut off frequency for noise reduction	Ustaw czestotliwosc odciecia redukcji szumu
+Set+MainDial	Set+Pokretlo
+Sets up stack focus to use the same range as rack focus.	Ustawia stack focus na ten sam zakres co rack focus.
+Settings about Depth of Field info displays.	Ustawienia wyswietlania glebi ostrosci.
+Several helpful image actions you can trigger in PLAY mode.	Przydatne akcje na obrazie w trybie PLAY.
+Shadow SNR limit	Limit SNR cieni
+Shadow copy.	Kopia cienia.
+Sharpness	Ostrosc obrazu
+Sharpness fineness	Drobnosc ostrosci
+Sharpness strength	Sila ostrosci
+Sharpness threshold	Prog ostrosci
+Shift the entire display left and right with EDMAC routines.	Przesun caly ekran w lewo i prawo przez EDMAC.
+Shoot	Zdjecia
+Shoot Preferences	Ustaw. zdjec
+Shoot one image with the hack, one without.	Zrob jedno zdjecie z hackiem, jedno bez.
+Shortcut key for enabling powersave modes right away.	Skrot do natychmiastowego wlaczenia oszczedzania energii.
+Shortcut keys	Skroty klawiszy
+Shortcuts	Skroty
+Shortcuts (LV only)	Skroty (tylko LV)
+Should be executed on both camera and QEMU.	Uruchom na aparacie i w QEMU.
+Show	Pokaz
+Show Buffer Graph	Pokaz wykres bufora
+Show CID info	Pokaz info CID
+Show CPU usage	Pokaz uzycie CPU
+Show EDMAC	Pokaz EDMAC
+Show EDMAC channels	Pokaz kanaly EDMAC
+Show GUI events	Pokaz zdarz. GUI
+Show MRC regs	Pokaz rejestry MRC
+Show Overlay	Pokaz nakladke
+Show Overlay FPS	Pokaz FPS nakladki
+Show boundaries	Pokaz granice
+Show console	Pokaz konsole
+Show current lens ID. Should match exiftool TEST.CR2 -LensType -b.	Pokaz ID obiektywu. Ma zgadzac sie z exiftool TEST.CR2 -LensType -b.
+Show current lens capability bits.	Pokaz bity mozliwosci obiektywu.
+Show current lens extender information byte.	Pokaz bajt informacji o konwerterze obiektywu.
+Show current lens focal length.	Pokaz ogniskowa obiektywu.
+Show current lens name (as reported by your lens or adapter).	Pokaz nazwe obiektywu (z obiektywu lub adaptera).
+Show current lens serial number. Not all cameras report this.	Pokaz numer seryjny obiektywu. Nie kazdy aparat go podaje.
+Show current lens version string.	Pokaz ciag wersji obiektywu.
+Show debug info	Pokaz info debug
+Show fake images	Pokaz atrapy obr.
+Show graph	Pokaz wykres
+Show hidden modules	Pokaz ukryte moduly
+Show in PLAY mode	Pokaz w trybie PLAY
+Show in photo mode	Pokaz w trybie zdjec
+Show memory addresses patched in Canon code or data areas.	Pokaz adresy pamieci zmienione w kodzie lub danych Canona.
+Show metered areas	Pokaz pola pomiaru
+Show previous pic	Pokaz poprzednie zdj.
+Show properties as they change.	Pokaz wlasciwosci przy zmianie.
+Show script	Pokaz skrypt
+Show tasks	Pokaz zadania
+Show the frame rate of overlay loop (zebras, peaking...)	Pokaz FPS petli nakladek (zebry, peaking...)
+Show where the white point and the SNR levels are metered	Pokaz gdzie mierzony jest punkt bieli i poziomy SNR
+Show which parts of the image are in focus.	Pokaz ktore czesci obrazu sa ostre.
+Show/hide script console.	Pokaz/ukryj konsole skryptow.
+Shows color distribution as U-V plot. For grading & WB.	Pokazuje rozklad kolorow jako wykres U-V. Do gradingu i WB.
+Shutter	migawka
+Shutter 	Migawka 
+Shutter Button	Spust migawki
+Shutter Count	Licznik migawki
+Shutter Lock	Blokada migawki
+Shutter fine-tuning	Dokl. czasu migawki
+Shutter range	Zakres migawki
+Shutter speed range, when Canon shows 1/30-1/4000.	Zakres czasow migawki, gdy Canon pokazuje 1/30-1/4000.
+Shutter/Aperture	Migawka/Przyslona
+Side effect: will show BUSY on the screen and might affect other functions.	Skutek uboczny: pokaze BUSY na ekranie, moze zaklocic inne funkcje.
+Sidecar file format, for deflicker metadata.	Format pliku sidecar dla metadanych deflicker.
+Sidecar file type	Typ pliku sidecar
+Silent Mode	Tryb cichy
+Silent Picture	Cichy obraz
+Simple	Prosty
+Simple: only consider defocus blur, ignoring diffraction effects.	Prosty: tylko rozmycie defokusem, bez dyfrakcji.
+Simulate minimum aperture value.	Symuluj minimalna wartosc przyslony.
+Sine	Sinus
+Single file	Pojedynczy plik
+SinglePress -> 100%	1 nacisniecie -> 100%
+Size	Rozmiar
+Size of the area on which motion shall be detected.	Rozmiar obszaru wykrywania ruchu.
+Size of zoom box (small / medium / large / full screen).	Rozmiar ramki zoom (mala / srednia / duza / pelny ekran).
+Size of zoom box (small / medium / large).	Rozmiar ramki zoom (mala / srednia / duza).
+Slightly sharper	Nieco ostrzej
+Slit-Scan Mode	Tryb Slit-Scan
+Slow down Canon GUI, disable auto exposure, white balance...	Spowalnia GUI Canon, wylacza auto ekspozycje, balans bieli...
+Slow down Canon GUI, lock digital expo while recording.	Spowalnia GUI Canon, blokuje ekspozycje cyfrowa przy nagrywaniu.
+Slowest shutter	Najdluzszy czas
+Slowest shutter speed for ETTR (longest exposure time).	Najdluzszy czas migawki dla ETTR (najdluzsza ekspozycja).
+Slows down the CF write speed to let you use certain cards.	Spowalnia zapis na CF, by uzyc niektorych kart.
+Small	Maly
+Small hacks	Male hacki
+Small-block malloc test (quick)	Test malloc (szybki)
+Smooth panning of the recording window (software dolly).	Plynne przesuwanie okna nagrywania (programowy dolly).
+Snap Simulation	Symulacja Snap
+Snap points	Punkty Snap
+Snap the focus box to preset points (press CENTER key)	Przyciagaj ramke ostrosci do punktow (klawisz CENTER)
+Some cards seem to get a bit faster after this.	Niektore karty sa po tym nieco szybsze.
+Sound	Dzwiek
+Sound Record	Nagr. dzwieku
+Sound Recorder	Rejestrator dzw.
+Sound goes out of sync, so it has to be recorded separately.	Dzwiek traci synchronizacje, wiec nagrywany jest osobno.
+Sound recording	Nagrywanie dzwieku
+Sound recording options provided by mlv_snd.	Opcje nagrywania dzwieku z mlv_snd.
+Space	Miejsce
+Space (clear)	Miejsce (wolne)
+Space GB	Miejsce GB
+Space Pics	Miejsce zdjec
+Span video file over SD + CF cards.	Dziel plik wideo na karty SD + CF.
+Span video file over cards to use SD+CF write speed.	Dziel plik wideo na karty: predkosc zapisu SD+CF.
+Speaker Volume	Glosnosc glosnika
+Speed	Szybkosc
+Speed for movie Auto ISO. Low values = smooth transitions.	Szybkosc Auto ISO w filmie. Niskie = plynne przejscia.
+SplitScreen	Dzielony ekran
+Spot Position	Pozycja punktu
+Spotmeter	Pomiar punktowy
+Spotmeter Unit	Jedn. spotmetru
+Spotmeter position: center or linked to focus box.	Pozycja spotmetera: srodek lub z ramka ostrosci.
+Spy properties	Podglad wlasciwosci
+Square	Kwadrat
+Start & CPUlens	Start i CPUlens
+Start Delay	Opoznienie startu
+Start Scan	Start skanu
+Start address	Adres poczatkowy
+Start after	Start po
+Start delay	Opoznienie startu
+Start delay. Useful to stabilize in photo mode.	Opoznienie startu. Pomaga ustabilizowac w trybie zdjec.
+Start image capture on half-shutter press (quick).	Start zdjecia po pol-wcisnieciu migawki (szybko).
+Start in MyMenu	Start w MyMenu
+Start in front or behind focus (varies among lenses)	Start przed lub za ostroscia (zalezy od obiektywu)
+Start logging	Zacznij logowanie
+Start logging EDMAC activity.	Zacznij logowanie aktywnosci EDMAC.
+Start only	Tylko start
+Start recording	Start nagrywania
+Start recording by pressing shutter halfway. Wired remote.	Start nagrywania pol-wcisnieciem migawki. Pilot przewodowy.
+Start scanline (very rough). Use for vertical positioning.	Linia startowa (bardzo zgrubnie). Do pozycji pionowej.
+Start the intervalometer after X seconds / minutes / hours.	Start interwalometru po X sekundach / minutach / godzinach.
+Start trigger	Wyzwalacz startu
+Status When Recording	Stan przy nagrywaniu
+Steady hands	Stabilne rece
+Step 1: achieve critical focus in LiveView with 10x zoom.	Krok 1: uzyskaj ostrosc w LiveView przy zoomie 10x.
+Step 2: run this and leave the camera still for ~2 minutes.	Krok 2: uruchom i zostaw aparat nieruchomo na ~2 minuty.
+Step Delay	Opoznienie kroku
+Step Size	Rozmiar kroku
+Step Wait	Czekanie kroku
+Step size for focus commands (same units as in EOS Utility)	Rozmiar kroku komend ostrosci (jak w EOS Utility)
+Step used when editing register values.	Krok przy edycji wartosci rejestrow.
+Sticky DOF Preview	Stala podgl. GO
+Sticky HalfShutter	Stale pol-wcisn.
+Stop after	Stop po
+Stop only	Tylko stop
+Stop the intervalometer after taking X shots.	Zatrzymaj interwalometr po X zdjeciach.
+Stop underexposing when at least 5% of the image gets	Przestan niedoswietlac gdy min. 5% obrazu osiagnie
+Stop underexposing when at least half of the image gets	Przestan niedoswietlac gdy min. polowa obrazu osiagnie
+Strength of ND Filter in EV	Sila filtra ND w EV
+Stresses graphics bandwith. Run this while recording.	Obciaza przepustowosc grafiki. Uruchom podczas nagrywania.
+Stretch Ratio	Wsp. rozciagania
+Stretches LiveView image vertically, for anamorphic lenses.	Rozciaga obraz LiveView w pionie, dla anamorfotow.
+Strong edges	Mocne krawedzie
+Strong edges: looks for edges, works best in low light.	Mocne krawedzie: szuka krawedzi, dobre przy slabym swietle.
+Stubs API test	Test Stubs API
+Style for recording	Styl do nagrywania
+Subtle image enhancements via DIGIC register tweaks.	Subtelne ulepszenia obrazu przez rejestry DIGIC.
+Swap INFO <--> PLAY	Zamien INFO <--> PLAY
+Swap MENU <--> ERASE	Zamien MENU <--> ERASE
+Swap U-V	Zamien U-V
+Swaps INFO and PLAY buttons.	Zamienia przyciski INFO i PLAY.
+Swaps MENU and ERASE buttons.	Zamienia przyciski MENU i ERASE.
+Swaps U and V channels (red <--> blue).	Zamienia kanaly U i V (czerwony <--> niebieski).
+Switches INFO screens very quickly.	Bardzo szybko przelacza ekrany INFO.
+Sync FPS with shutter speed, for long exposures in LiveView.	Synchronizuj FPS z czasem migawki, dlugie ekspozycje w LiveView.
+Sync beep	Sygnal synchronizacji
+Sync w. Shutter	Synchr. z migawka
+TV minimum	Minimum Tv
+Tag: Take	Znacznik: ujecie
+Tag: Text	Znacznik: tekst
+Take a Pic	Zrob zdjecie
+Take a pic	Zrob zdjecie
+Take a pic every	Zdjecie co
+Take a picture when subject is moving or exposure changes.	Zrob zdjecie gdy obiekt sie rusza lub zmienia sie ekspozycja.
+Take a screenshot for each ML menu.	Zrob zrzut ekranu dla kazdego menu ML.
+Take a silent picture when you press the shutter halfway.	Zrob ciche zdjecie po pol-wcisnieciu migawki.
+Take darker images.	Rob ciemniejsze zdjecia.
+Take odd pictures with flash, even pictures without flash.	Nieparzyste zdjecia z lampa, parzyste bez lampy.
+Take pics in LiveView without moving the shutter mechanism.	Zdjecia w LiveView bez ruchu mechanizmu migawki.
+Take pictures at fixed intervals (for timelapse).	Zdjecia w stalych odstepach (timelapse).
+Takes a picture when the subject comes in focus. MF only.	Zdjecie gdy obiekt wejdzie w ostrosc. Tylko MF.
+Takes pictures at different focus points.	Zdjecia w roznych punktach ostrosci.
+Tap or press PLAY	Dotknij lub PLAY
+Target YRES	Docelowe YRES
+Task	Zadanie
+Task info: ID, name, priority, wait_id, mem, state.	Info o zadaniu: ID, nazwa, priorytet, wait_id, pamiec, stan.
+Task info: name, priority, stack memory usage.	Info o zadaniu: nazwa, priorytet, uzycie pamieci stosu.
+Task list	Lista zadan
+Temperature	Temperatura
+Test 70x/65x/50x series	Test serii 70x/65x/50x
+Test GUI modes (DANGEROUS!!!)	Test trybow GUI (NIEBEZP.!!!)
+Test HTP series	Test serii HTP
+Test ISO 100x/160x/80x series	Test serii ISO 100x/160x/80x
+Test beep sound	Test sygnalu
+Test: All chars	Test: wszystkie znaki
+Test: Alpha	Test: litery
+Test: Alphanumeric	Test: litery i cyfry
+Test: File	Test: plik
+Test: Hexadecimal	Test: szesnastkowy
+Test: Math	Test: matematyka
+Test: Numeric	Test: cyfry
+Test: Punctuation	Test: interpunkcja
+Test: Speed	Test: Szybkosc
+Tests Canon functions called by ML. SET=once, PLAY=100x.	Testuje funkcje Canona wywolywane przez ML. SET=raz, PLAY=100x.
+Tests SRM memory allocation routines.	Testuje procedury alokacji pamieci SRM.
+Tests proper usage of Canon API calls in ML menu backend.	Testuje poprawne uzycie API Canona w backendzie menu ML.
+Tests to confirm our hypothesis on how EDMAC works.	Testy potwierdzajace hipoteze o dzialaniu EDMAC.
+Tests to make sure Magic Lantern is stable and won't crash.	Testy stabilnosci Magic Lantern, by nie wieszal sie.
+Tests various functions for thread safety. WIP.	Testuje funkcje pod katem bezpieczenstwa watkow. WIP.
+The camera may turn into a 1DX or it may explode.	Aparat moze zmienic sie w 1DX albo wybuchnac.
+The focus offset in steps	Przesuniecie ostrosci w krokach
+The frame at which to apply this keyframe	Klatka, w ktorej dzialac ma ta klatka kluczowa
+The logging buffer size is fixed at 2048 samples.	Bufor logowania ma staly rozmiar 2048 probek.
+The screenshot will contain BMP and YUV overlays.	Zrzut ekranu bedzie zawierac nakladki BMP i YUV.
+This changes Canon card selection at startup - nothing else.	Zmienia wybor karty Canona przy starcie - nic wiecej.
+This checks if the speed drop is indeed caused by cache overflow.	Sprawdza, czy spadek szybkosci wynika z przepelnienia cache.
+This feature only works as long as you don't trigger autofocus.	Ta funkcja dziala dopoki nie uruchomisz autofokusa.
+This lens	Ten obiektyw
+This lens, prime/both	Ten obiektyw, stalka/oba
+This lens, tele end	Ten obiektyw, tele
+This lens, wide end	Ten obiektyw, szeroki
+This restores ML default settings, by deleting all CFG files.	Przywraca domyslne ustawienia ML, kasujac pliki CFG.
+This sequence will be auto-loaded at startup.	Ta sekwencja zaladuje sie automatycznie przy starcie.
+This used to crash the 500D if the test was run while recording.	Dawniej wieszalo 500D, gdy test dzialal w czasie nagrywania.
+This works by lowering ISO => you may get pink highlights.	Dziala przez obnizenie ISO => mozliwe rozowe swiatla.
+Thread safety test	Test bezp. watkow
+Threshold	Prog
+Time	Czas
+Time 0..10s	Czas 0..10s
+Time 0..1h	Czas 0..1h
+Time 0..1m	Czas 0..1m
+Time 0..24h	Czas 0..24h
+Time 0..500ms	Czas 0..500ms
+Time 113..512	Czas 113..512
+Time Indicator	Wskaznik czasu
+Time Until 4GB	Czas do 4GB
+Time indicator	Wskaznik czasu
+Time indicator while recording.	Wskaznik czasu podczas nagrywania.
+Timelapse Play	Odtw. timelapse
+Timing generator freq. (READ-ONLY). FPS = F/timerA/timerB.	Czest. generatora czasu (TYLKO ODCZYT). FPS = F/timerA/timerB.
+Tip: if it gets really dark, also enable FPS override.	Wskazowka: gdy bardzo ciemno, wlacz tez nadpisanie FPS.
+Tip: in photo mode, it makes LiveView usable in darkness.	Wskazowka: w trybie foto robi LiveView uzytecznym w ciemnosci.
+Tip: it prevents you from changing it by mistake.	Wskazowka: chroni przed przypadkowa zmiana.
+Tip: load the 'plot' module to get a nice graph.	Wskazowka: zaladuj modul 'plot' dla ladnego wykresu.
+Tip: press MENU to interrupt the stacking sequence.	Wskazowka: MENU przerywa sekwencje stackowania.
+Tip: set this to -1 for a nice vignette effect.	Wskazowka: ustaw -1 dla ladnej winiety.
+To change this setting: Prefs -> Config options	Aby zmienic: Ustawienia -> Config options
+To start ramping, press 	Aby zaczac ramping, nacisnij 
+To trigger, hold shutter pressed halfway for 1 second.	Aby wyzwolic, przytrzymaj migawke w pol na 1 sekunde.
+Toggle	Przelacz
+Toggle EDMAC logging	Przelacz logowanie EDMAC
+Tone Frequency	Czestotl. tonu
+Tone Waveform	Ksztalt tonu
+Too long recording makes empty files on ExFAT, ok on FAT32	Zbyt dlugie nagranie robi puste pliki na ExFAT, ok na FAT32
+Top bar	Gorny pasek
+Top->Bottom	Gora->Dol
+Top-Left	Gora-Lewo
+Top-Right	Gora-Prawo
+Total Mirror	Suma lustra
+Total Shots	Suma zdjec
+Total Shutter	Suma migawki
+Total memory allocated by ML. Press SET for detailed info.	Calkowita pamiec ML. Nacisnij SET dla szczegolow.
+Trace output	Wyjscie sledzenia
+Trap Focus	Pulapka ostrosci
+Trigger Magic Zoom by focus ring or half-shutter.	Magic Zoom z pierscienia ostrosci lub pol-wcisniecia.
+Trigger Mode	Tryb wyzwalania
+Trigger by	Wyzwalanie przez
+Trigger key(s)	Klawisz(e) wyzw.
+Trigger level	Poziom wyzwalania
+Trigger level (dB)	Poziom wyzw. (dB)
+Trigger mode	Tryb wyzwalania
+Try 75% if you get black borders (e.g. Samyang 8mm on 5D).	Sprobuj 75% przy czarnych ramkach (np. Samyang 8mm na 5D).
+Try different options for the best performance.	Wyprobuj rozne opcje dla najlepszej wydajnosci.
+TryPostEvent Log	Log TryPostEvent
+Tuning parameters and prefs for rack/stack/follow focus.	Parametry i ustawienia dla rack/stack/follow focus.
+Turn off	Wylacz
+Turn off GlobalDraw	Wyl. GlobalDraw
+Turn off GlobalDraw when idle, to save some CPU cycles.	Wylacz GlobalDraw w bezczynnosci, by oszczedzic CPU.
+Turn off LCD	Wylacz LCD
+Turn off display. Will also pause LiveView if not recording.	Wylacz ekran. Wstrzyma tez LiveView, jesli nie nagrywasz.
+Turn on the front LED [PLAY] or make display bright [SET].	Wlacz diode z przodu [PLAY] lub rozjasnij ekran [SET].
+Turn the screen on/off while taking bulb exposure.	Wlacz/wylacz ekran podczas ekspozycji bulb.
+Tweaks	Poprawki
+Tweaks for LiveView focus box: move faster, snap to points.	Poprawki ramki ostrosci LiveView: szybszy ruch, przyciaganie.
+Type of waveform to be generated: square, sine, white noise.	Typ fali: prostokat, sinus, szum bialy.
+UV scaling	Skalowanie UV
+Underexposure	Niedoswietlenie
+Underexposure threshold.	Prog niedoswietlenia.
+Unmount SD card	Odlacz karte SD
+Up/Down dir	Kier. Gora/Dol
+Update the overlay whenever you take a picture.	Odswiez nakladke po kazdym zdjeciu.
+UpsideDown mode	Tryb do gory nogami
+Use Autofocus	Uzyj autofokusa
+Use Av+MainDial together to perform selected action.	Av+pokretlo glowne razem wykonuja wybrana akcje.
+Use Global Time	Uzyj czasu glob.
+Use LCD sensor	Uzyj czujnika LCD
+Use RAW zebras	Uzyj zebr RAW
+Use RAW zebras if possible.	Uzywaj zebr RAW jesli mozliwe.
+Use SET button	Uzyj przycisku SET
+Use SRM Job Memory	Uzyj pamieci SRM Job
+Use SRM memory	Uzyj pamieci SRM
+Use arrow keys (joystick) to move the window.	Strzalkami (joystickiem) przesuwasz okno.
+Use canon screen for edit	Ekran Canon do edycji
+Use external trigger to start/pause recording within a video clip.	Zewn. wyzwalacz startuje/pauzuje nagrywanie w klipie.
+Use for horizontal centering.	Do centrowania poziomego.
+Use in LV	Uzyj w LV
+Use left & right for minimum. Main dial for maximum.	Lewo i prawo dla minimum. Pokretlo glowne dla maksimum.
+Use shortcut key	Uzyj skrotu
+Use smooth exposure transitions, by compensating with ISO.	Plynne przejscia ekspozycji, kompensacja przez ISO.
+Use the LCD face sensor as a simple remote (avoids shake).	Czujnik twarzy LCD jako prosty pilot (bez drgan).
+Use the LCD face sensor as an extra key in ML.	Czujnik twarzy LCD jako dodatkowy klawisz w ML.
+Use the old Zoom In button, as in 5D2. Double-click in LV.	Stary przycisk Zoom In jak w 5D2. Dwuklik w LV.
+Use this module with an external intervalometer	Uzyj tego modulu z zewnetrznym interwalometrem
+Use this to allow spec(ta)cular highlights to be clipped.	Pozwala obcinac swiatla (spec(ta)kularne).
+Use this to prevent data loss at card full.	Chroni przed utrata danych przy pelnej karcie.
+Use with care, it can cause ERR 70 and endless loop.	Ostroznie: moze wywolac ERR 70 i petle bez konca.
+Used to compute bulb time from current settings	Do obliczenia czasu bulb z biezacych ustawien
+Useful for figuring out how image capture/processing works.	Pomaga zrozumiec, jak dziala zapis/obrobka obrazu.
+Useful for finding image buffers.	Pomaga znalezc bufory obrazu.
+Useful for long exposures, manual lenses, manual video ctl.	Przydatne do dlugich ekspozycji, recznych obiektywow i wideo.
+Useful to find which channels can be used in LiveView.	Pomaga znalezc kanaly dostepne w LiveView.
+Val hex32	Wart. hex32
+Val int16	Wart. int16
+Val int32	Wart. int32
+Val int8	Wart. int8
+Val string	Wart. tekst
+Value          	Wartosc          
+Value as 2 x int16. Toggle: changes second value.	Wartosc jako 2 x int16. Przelacz: zmienia druga wartosc.
+Value as 4 x int8.	Wartosc jako 4 x int8.
+Value as hex.	Wartosc jako hex.
+Value as int32.	Wartosc jako int32.
+Value as string.	Wartosc jako tekst.
+Value max	Wartosc maks
+Value min	Wartosc min
+Var count	Liczba zmiennych
+Vectorscope	Wektoroskop
+Version	Wersja
+Vertical selection	Wybor pionowy
+Very high	Bardzo wysoki
+Very low	Bardzo niski
+Video Hacks	Hacki wideo
+Vignetting	Winietowanie
+Vignetting correction or effects.	Korekcja winietowania lub efekty.
+Voice Tags	Znaczniki glosu
+Volume for ML beeps and WAV playback (1-5).	Glosnosc beepow ML i odtwarzania WAV (1-5).
+WB warning	Ostrzezenie WB
+WBShift B/A	Korekta WB B/A
+WBShift G/M	Korekta WB G/M
+Wait for 'focus done' signal before sending next command.	Czekaj na sygnal 'ostrosc gotowa' przed nastepna komenda.
+Warn if some of your settings are changed by mistake.	Ostrzegaj, gdy ustawienia zmienione przez pomylke.
+Warn if you change the picture quality to something else.	Ostrzegaj przy zmianie jakosci obrazu na inna.
+Warn if you disable AWB by mistake.	Ostrzegaj, gdy wylaczysz AWB przez pomylke.
+Warn if you enable ALO by mistake.	Ostrzegaj, gdy wlaczysz ALO przez pomylke.
+Warn if you turn the mode dial to some other position.	Ostrzegaj, gdy pokretlo trybow ustawisz na inna pozycje.
+Warn on Manual / Automatic Focus	Ostrzegaj o ostrosci Reczna / Automatyczna
+Warn type, LED, Messagebox, Beep	Typ ostrzezenia, LED, Komunikat, Beep
+Warning for bad settings	Ostrz. zle ustaw.
+Warning message	Komunikat ostrz.
+Wave	Fala
+Waveform	Przebieg
+Waveform Size	Rozmiar przebiegu
+Waveform size: Small / Large / FullScreen.	Rozmiar waveform: Maly / Duzy / Pelny ekran.
+What ISOs should be available from main menu and shortcuts.	Jakie ISO maja byc w menu glownym i skrotach.
+What to display in top-right corner while recording.	Co pokazac w prawym gornym rogu podczas nagrywania.
+What to do when you press SET and turn the scrollwheel.	Co robi SET i obrot pokretla.
+When enabled it will ask for the encryption password right after camera powerup.	Po wlaczeniu zapyta o haslo szyfrowania zaraz po starcie aparatu.
+When recording	Podczas nagrywania
+When should the exposure be adjusted for ETTR:	Kiedy dostosowac ekspozycje dla ETTR:
+When to display ML overlay graphics (zebra, histogram...)	Kiedy pokazywac nakladki ML (zebry, histogram...)
+When you change Av, ML adjusts Tv and ISO to keep exposure.	Zmiana Av: ML dostosuje Tv i ISO, by zachowac ekspozycje.
+When you change ISO, ML adjusts Tv and Av to keep exposure.	Zmiana ISO: ML dostosuje Tv i Av, by zachowac ekspozycje.
+When you change Tv, ML adjusts Av and ISO to keep exposure.	Zmiana Tv: ML dostosuje Av i ISO, by zachowac ekspozycje.
+When you exit ML menu, or at camera startup.	Po wyjsciu z menu ML lub przy starcie aparatu.
+When you press halfshutter exposure will be set.	Po pol-wcisnieciu migawki ekspozycja zostanie ustawiona.
+WhenIdle	W bezczynnosci
+Where to apply the AFMA adjustment.	Gdzie zastosowac korekcje AFMA.
+Where to apply the AFMA adjustment:	Gdzie zastosowac korekcje AFMA:
+Where to meter for deflicking. Recommended: 50% (median).	Gdzie mierzyc deflicker. Zalecane: 50% (mediana).
+Where to place the exposure level for processed pics	Gdzie umiescic poziom ekspozycji przetworzonych zdjec
+Which images should get replaced by fake images.	Ktore obrazy zastapic obrazami zastepczymi.
+While recording only. -40...0 dB, yellow -12 dB, red -3 dB.	Tylko nagrywanie. -40...0 dB, zolty -12 dB, czerwony -3 dB.
+White Balance	Balans bieli
+White Noise	Bialy szum
+Will not sync properly in burst mode or when taking pics quickly.	Nie zsynchronizuje sie w serii ani przy szybkich zdjeciach.
+Wind Filter	Filtr wiatru
+With some clever post, you get less shadow noise (more DR).	Z madra postprodukcja masz mniej szumu w cieniach (wiecej DR).
+With the LCD sensor you may wakeup or force powersave mode.	Czujnik LCD moze wybudzic lub wlaczyc oszczedzanie energii.
+Workarounds for disabling Canon graphics elements.	Obejscia wylaczajace elementy graficzne Canona.
+Write a file to the card before recording.	Zapisz plik na karte przed nagrywaniem.
+Write a large file on the card at camera startup.	Zapisz duzy plik na karte przy starcie aparatu.
+Write an execution trace. Causes perfomance drop.	Zapisuje slad wykonania. Obniza wydajnosc.
+Write speed on both CF and SD cards at the same time.	Szybkosc zapisu na CF i SD jednoczesnie.
+Writes 0xBAADBAAD to address 0 (simulating a null pointer error).	Zapisuje 0xBAADBAAD pod adres 0 (symulacja bledu null pointer).
+Wrong Password	Zle haslo
+YUV-based, Luma	Z YUV, Luma
+YUV-based, RGB	Z YUV, RGB
+Yellow	Zolty
+You can draw your own cropmarks in Paint.	Mozesz rysowac wlasne cropmarks w Paint.
+You can fine-tune this, but don't expect miracles.	Mozna to dostroic, ale nie licz na cuda.
+You can focus with arrow keys or with the LCD sensor	Ostrosc strzalkami lub czujnikiem LCD
+You can hide the focus box (the little white rectangle).	Mozna ukryc ramke ostrosci (maly bialy prostokat).
+You can hide zebras when recording.	Mozna ukryc zebry podczas nagrywania.
+You can link MLU with self-timer (handy).	Mozna polaczyc MLU z samowyzwalaczem (wygodne).
+You can take virtual (fake) pictures just for testing.	Mozna robic wirtualne (falszywe) zdjecia do testow.
+You can toggle MLU w. DirectPrint or link it to self-timer.	Mozna przelaczac MLU przez DirectPrint lub z samowyzwalaczem.
+You have to press halfshutter for a while.	Trzeba chwile przytrzymac pol-wcisniecie.
+You have to restart camera before setting takes effect.	Uruchom aparat ponownie, by zmiana zadzialala.
+You may also have cropmarks in Playback mode.	Cropmarks mozesz miec tez w odtwarzaniu.
+You may get higher bitrates if you record sound separately.	Mozliwy wyzszy bitrate przy osobnym nagrywaniu dzwieku.
+You may use the LiveView button to protect images quickly.	Przyciskiem LiveView mozna szybko chronic zdjecia.
+You may use the LiveView button to protect or rate images.	Przyciskiem LiveView mozna chronic lub oceniac zdjecia.
+You should clear all keyframes when switching this setting	Wyczysc wszystkie klatki kluczowe przy zmianie tego ustawienia
+You should have a valid image on the card.	Na karcie musi byc poprawny obraz.
+You will need to restart the camera for the changes to take effect.	Uruchom ponownie aparat, aby zmiany zadzialaly.
+You'll have to take the battery out after running most of these.	Po wiekszosci z nich trzeba wyjac baterie.
+Zebra stripes: show overexposed or underexposed areas.	Zebry: pokaz prze- lub niedoswietlone obszary.
+Zebras	Zebry
+Zoom In	Przybliz
+Zoom box for checking focus. Can be used while recording.	Ramka zoom do sprawdzania ostrosci. Dziala podczas nagrywania.
+Zoom on HalfShutter	Zoom na pol-wcisn.
+Zoom when recording / trigger from focus ring / Zoom button	Zoom przy nagrywaniu / z pierscienia ostrosci / przyciskiem Zoom
+Zoom when you turn the focus ring (only some Canon lenses).	Zoom przy obrocie pierscienia ostrosci (tylko niektore Canony).
+Zoom with Focus Ring	Zoom pierscieniem
+Zoom with old button	Zoom starym przyc.
+ZoomIn (+)	Przybliz (+)
+[GLOBAL] If you hold the SET button pressed at camera startup:	[GLOBAL] Jesli przytrzymasz SET przy starcie aparatu:
+[Q]: fix here rack end point. SET+L/R: start point.	[Q]: tu ustaw koniec rack. SET+L/R: punkt startu.
+[READ-ONLY] How much more DR you get with current settings	[TYLKO ODCZYT] Ile wiecej DR dla biezacych ustawien
+[READ-ONLY] How much of midtones will get better resolution	[TYLKO ODCZYT] Ile polcieni dostanie lepsza rozdzielczosc
+[mlv_snd] Enable log file tracing. Needs camera restart.	[mlv_snd] Wlacz slad do pliku log. Wymaga restartu aparatu.
+[mlv_snd] Enable sound recording for MLV.	[mlv_snd] Wlacz nagrywanie dzwieku dla MLV.
+[mlv_snd] Select your sampling rate.	[mlv_snd] Wybierz czestotliwosc probkowania.
+aperture	przyslona
+binary string	ciag binarny
+but if you want to optimize the video buffering algorithms, try it.	ale jesli chcesz optymalizowac buforowanie wideo, sprobuj.
+disable	wylacz
+dist	odl.
+first-order high pass filter for DC cut	filtr gornoprzepustowy 1. rzedu do ciecia DC
+focal	ogniskowa
+focal mm	ogniskowa mm
+in mids & shadows. It will disable dual ISO if not needed.	w polcieniach i cieniach. Wylaczy dual ISO jesli zbedne.
+mode	tryb
+noisier than selected SNR => will clip more highlights.	bardziej szumi niz wybrane SNR => wiecej obcietych swiatel.
+normal	normalny
+or hold it pressed halfway (enables image stabilization).	lub przytrzymaj w pol (wlacza stabilizacje obrazu).
+other than AF	inne niz AF
+other than AWB	inne niz AWB
+other than Av	inne niz Av
+other than M	inne niz M
+other than MF	inne niz MF
+other than OFF	inne niz WYL
+other than P	inne niz P
+other than RAW	inne niz RAW
+other than Tv	inne niz Tv
+other than fine	inne niz fine
+popup only	tylko okno
+popup, beep	okno, sygnal
+popup, rep. beep	okno, powt. sygnal
+rep. popup	powt. okno
+reverse	odwrotnie
+second-order high pass filter for noise cut	filtr gornoprzepustowy 2. rzedu do ciecia szumu
+shoot contig	zdjecia ciagle
+shoot total	zdjecia razem
+shutter	migawka
+so all your pics look equally exposed, without flicker.	aby wszystkie zdjecia mialy rowna ekspozycje, bez migotania.
+stack space	miejsce stosu
+time :	czas :
+time hrs	czas godz
+time min	czas min
